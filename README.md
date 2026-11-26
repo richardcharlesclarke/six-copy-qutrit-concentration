@@ -1,5 +1,7 @@
 # Optimal copy number and Haar yield for exact qutrit magic concentration
 
+[alphaXiv preprint, version 1](https://www.alphaxiv.org/abs/2611.six-copy-qutrit-magic-concentration) · Physics / Quantum Physics (`quant-ph`) · 26 November 2026
+
 Six copies of an unknown pure nonstabilizer qutrit suffice to herald the exact Norrell state, (|1⟩ + |2⟩)/√2. The maximum unconditional success probability per six-copy attempt, averaged over Haar-random pure qutrit inputs, is **2/5**. The attaining protocol has strictly positive success probability on every pure nonstabilizer input. Five copies cannot universally herald a fixed pure nonstabilizer target.
 
 The allowed operations are qutrit Clifford unitaries, stabilizer ancillas, Pauli measurements resolving all three eigenvalues, classical randomness, feedforward, postselection and discards. Individual inputs have different success probabilities. The protocol succeeds with probability 1/2 on the Strange input.

@@ -79,5 +79,7 @@
   },
   "datePublished": "2026-11-26",
   "url": "https://github.com/richardcharlesclarke/six-copy-qutrit-concentration/releases/tag/v1.0.0",
-  "license": "https://creativecommons.org/publicdomain/zero/1.0/"
+  "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "sameAs": "https://www.alphaxiv.org/abs/2611.six-copy-qutrit-magic-concentration",
+  "identifier": "alphaXiv:2611.six-copy-qutrit-magic-concentration"
 }
