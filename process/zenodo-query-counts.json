@@ -1,0 +1,114 @@
+{
+  "service": "Zenodo public records API",
+  "observedDate": "2026-11-26",
+  "queries": [
+    {
+      "q": "Norrell",
+      "url": "https://zenodo.org/api/records?q=Norrell&size=25",
+      "http_status": 200,
+      "total": 13
+    },
+    {
+      "q": "Norrell AND qutrit",
+      "url": "https://zenodo.org/api/records?q=Norrell+AND+qutrit&size=25",
+      "http_status": 200,
+      "total": 0
+    },
+    {
+      "q": "Norrell AND (Haar OR concentration)",
+      "url": "https://zenodo.org/api/records?q=Norrell+AND+%28Haar+OR+concentration%29&size=25",
+      "http_status": 200,
+      "total": 0
+    },
+    {
+      "q": "Norell AND qutrit",
+      "url": "https://zenodo.org/api/records?q=Norell+AND+qutrit&size=25",
+      "http_status": 200,
+      "total": 0
+    },
+    {
+      "q": "(Norrell OR Norell) AND (concentration OR Haar) AND (qutrit OR qudit)",
+      "url": "https://zenodo.org/api/records?q=%28Norrell+OR+Norell%29+AND+%28concentration+OR+Haar%29+AND+%28qutrit+OR+qudit%29&size=25",
+      "http_status": 200,
+      "total": 0
+    },
+    {
+      "q": "\"magic state concentration\"",
+      "url": "https://zenodo.org/api/records?q=%22magic+state+concentration%22&size=25",
+      "http_status": 200,
+      "total": 0
+    },
+    {
+      "q": "(qutrit OR qutrits OR qudit OR qudits) AND \"magic state concentration\"",
+      "url": "https://zenodo.org/api/records?q=%28qutrit+OR+qutrits+OR+qudit+OR+qudits%29+AND+%22magic+state+concentration%22&size=25",
+      "http_status": 200,
+      "total": 0
+    },
+    {
+      "q": "(qutrit OR qutrits) AND (Norrell OR Norell) AND (\"six copies\" OR \"six-copy\" OR \"six copies\" OR \"six-copy protocol\")",
+      "url": "https://zenodo.org/api/records?q=%28qutrit+OR+qutrits%29+AND+%28Norrell+OR+Norell%29+AND+%28%22six+copies%22+OR+%22six-copy%22+OR+%22six+copies%22+OR+%22six-copy+protocol%22%29&size=25",
+      "http_status": 200,
+      "total": 0
+    },
+    {
+      "q": "metadata.title:(Norrell)",
+      "url": "https://zenodo.org/api/records?q=metadata.title%3A%28Norrell%29&size=25",
+      "http_status": 200,
+      "total": 2
+    },
+    {
+      "q": "(qutrit OR qutrits) AND (concentration OR concentrating) AND (magic OR stabilizer OR stabiliser)",
+      "url": "https://zenodo.org/api/records?q=%28qutrit+OR+qutrits%29+AND+%28concentration+OR+concentrating%29+AND+%28magic+OR+stabilizer+OR+stabiliser%29&size=25",
+      "http_status": 200,
+      "total": 0
+    },
+    {
+      "q": "(qutrit OR qutrits) AND Haar AND (magic OR stabilizer OR stabiliser)",
+      "url": "https://zenodo.org/api/records?q=%28qutrit+OR+qutrits%29+AND+Haar+AND+%28magic+OR+stabilizer+OR+stabiliser%29&size=25",
+      "http_status": 200,
+      "total": 2
+    },
+    {
+      "q": "(Norrell OR Norell) AND (\"six-copy\" OR \"six copies\" OR \"6-copy\")",
+      "url": "https://zenodo.org/api/records?q=%28Norrell+OR+Norell%29+AND+%28%22six-copy%22+OR+%22six+copies%22+OR+%226-copy%22%29&size=25",
+      "http_status": 200,
+      "total": 0
+    },
+    {
+      "q": "Norrell AND Strange",
+      "url": "https://zenodo.org/api/records?q=Norrell+AND+Strange&size=25",
+      "http_status": 200,
+      "total": 2
+    },
+    {
+      "q": "qutrit",
+      "url": "https://zenodo.org/api/records?q=qutrit&size=25",
+      "http_status": 200,
+      "total": 267
+    },
+    {
+      "q": "\"universal magic state concentration\"",
+      "url": "https://zenodo.org/api/records?q=%22universal+magic+state+concentration%22&size=25",
+      "http_status": 200,
+      "total": 0
+    },
+    {
+      "q": "metadata.title:(\"magic state\" AND concentration)",
+      "url": "https://zenodo.org/api/records?q=metadata.title%3A%28%22magic+state%22+AND+concentration%29&size=25",
+      "http_status": 200,
+      "total": 0
+    },
+    {
+      "q": "metadata.title:(qutrit AND concentration)",
+      "url": "https://zenodo.org/api/records?q=metadata.title%3A%28qutrit+AND+concentration%29&size=25",
+      "http_status": 200,
+      "total": 0
+    },
+    {
+      "q": "(qutrit OR qutrits) AND (\"one-shot\" OR heralded) AND (\"magic state\" OR \"magic states\")",
+      "url": "https://zenodo.org/api/records?q=%28qutrit+OR+qutrits%29+AND+%28%22one-shot%22+OR+heralded%29+AND+%28%22magic+state%22+OR+%22magic+states%22%29&size=25",
+      "http_status": 200,
+      "total": 0
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+column norms 20 30 rays 36
+score(my scale)	score/10	diag	count
+8280	828	0	270
+8640	864	0	360
+10080	1008	0	540
+10800	1080	0	540
+11160	1116	0	45
+11340	1134	0	540
+11700	1170	0	300
+11880	1188	0	45
+14040	1404	0	360
+14400	1440	0	120
+15120	1512	0	120
+20520	2052	1	25
+22680	2268	1	15
+best=22680 ; sector contribution = 22680/453600 ; eight sectors = 181440/453600
+../bin/bellman_fresh rays.txt columns.txt fresh_scores.txt  74.59s user 3.27s system 7% cpu 18:20.74 total

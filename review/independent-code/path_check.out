@@ -1,0 +1,4 @@
+(c) max error of decode isometries vs Pauli eigenprojectors: 1.5383342257979327e-15
+(b0) decoded Haar operator equals (uu^+ + vv^+/20 + ww^+/30): 2.220446049250313e-16
+(a) paths 600: leaf-test vs physical exactness agree 600, disagree 0, exact leaves 85
+(b) max |Haar(K) - score*levelfactor/(27*28*20*30)| over exact leaves: 1.3010426069826053e-18

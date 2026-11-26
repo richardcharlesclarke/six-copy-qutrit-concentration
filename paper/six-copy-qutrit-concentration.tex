@@ -1,0 +1,332 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[margin=26mm,top=23mm,bottom=25mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,microtype,xcolor,hyperref}
+\definecolor{links}{HTML}{174F60}
+\hypersetup{colorlinks=true,allcolors=links,pdftitle={Optimal copy number and Haar yield for exact qutrit magic concentration},pdfauthor={}}
+\setlength{\emergencystretch}{1.35em}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\F}{\mathbb F_3}
+\newcommand{\C}{\mathbb C}
+\newcommand{\ket}[1]{\lvert #1\rangle}
+\newcommand{\bra}[1]{\langle #1\rvert}
+\newcommand{\Sym}{\operatorname{Sym}}
+\newcommand{\ran}{\operatorname{ran}}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\N}{\ket{N}}
+\newcommand{\w}{\omega}
+\numberwithin{equation}{section}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries Optimal copy number and Haar yield\\[3pt] for exact qutrit magic concentration\par}
+\vspace{8pt}
+Research direction and correspondence --- Dr Richard Clarke\par
+{\small\href{mailto:richardcharlesclarke@gmail.com}{richardcharlesclarke@gmail.com}\par}
+\vspace{3pt}
+26 November 2026
+\end{center}
+\begin{abstract}
+We determine the minimum number of identical copies of an unknown pure nonstabilizer qutrit needed to prepare a Norrell state exactly by a heralded stabilizer protocol. Six copies suffice. Collective Pauli measurements and three adaptive measurements of relative coordinates prepare the target exactly. Every pure nonstabilizer input has positive success probability. Conversely, no protocol on five copies can universally produce any fixed pure nonstabilizer qutrit, even with stabilizer ancillas, adaptive measurements and discards. The proof classifies four Pauli constraints forced by the rejection of all stabilizer inputs. The optimal six-copy Haar-average success probability for the Norrell target is exactly $2/5$. We prove the upper bound by reducing arbitrary adaptive stabilizer circuits to a finite tree of logical Pauli measurements and evaluating its recursion in exact arithmetic. The same six-copy threshold holds for a pure input on any fixed number of qutrits.
+\end{abstract}
+
+\section{The concentration problem}
+Suppose a source repeatedly emits the same unknown pure state. A universal concentration protocol must herald an exact copy of a prescribed magic state, with positive probability for every pure nonstabilizer input. Rizzo and Leone introduced this task for qubits. They proved the six-copy threshold and the optimal six-copy success probability for producing a controlled-controlled-$Z$ resource state from pure qubit inputs, and identified higher local dimensions as an open direction \cite{RL}. Zhang subsequently improved the achievable yield for the eight-copy qubit-to-CCZ problem using adaptive checks \cite{Zhang}. We consider the first odd prime dimension and take as target the Norrell representative \cite{Veitch,Prakash}
+\begin{equation}
+                  \N=(\ket1+\ket2)/\sqrt2.                 \label{eq:N}
+\end{equation}
+The Norrell state supplies a known resource for non-Clifford gate injection \cite[Appendix A]{Prakash}.
+
+Our free operations are qutrit Clifford unitaries, stabilizer ancillas, Pauli measurements, classical randomness and feedforward, postselection, and discards. Measuring a nonscalar Pauli resolves its three eigenvalues. Outcomes may be grouped classically after the measurement. A coherent two-outcome projection onto $\operatorname{span}\{\ket1,\ket2\}$ and its complement would be an extra resource. Acting on the free state $(\ket0+\ket1+\ket2)/\sqrt3$, it would already herald $\N$ with probability $2/3$. The successful output is one qutrit. The circuit and the acceptance rule are fixed independently of the input. For an input vector $\psi$, write $\rho_\psi=\ket{\psi}\bra{\psi}$. An exact protocol with target $T$ has a trace-nonincreasing success map $\mathcal E$ satisfying
+\begin{equation}
+       \mathcal E(\rho_\psi^{\otimes n})=p(\psi)\rho_T,
+       \qquad p(\psi)>0 \quad\text{for every pure nonstabilizer }\psi.
+\end{equation}
+The assumptions concern the number of source copies per attempt. The probability may depend on $\psi$.
+
+\begin{theorem}\label{thm:main}
+Six copies suffice for universal exact concentration to $\N$, with optimal Haar-average success probability $2/5$ among all allowed six-copy protocols for this target. For any fixed pure nonstabilizer qutrit $T$, universal exact concentration to $T$ is impossible with five or fewer copies.
+\end{theorem}
+
+Dawkins and Howard gave a four-qutrit code with a Norrell limiting state under iteration and a depolarizing-noise threshold of about $0.32989$ \cite{DH}. A five-qutrit code also distills states in particular regions under iteration \cite{Anwar}. Prakash also gave an exact two-copy conversion to $\N$ for all states supported on $\ket1,\ket2$ with both amplitudes nonzero \cite[Appendix A]{Prakash}. The protocol below obtains two equal amplitudes up to a correctable phase by measuring relative coordinates of all six inputs.
+
+There is a dimension-specific obstacle to proving optimality. For qubits the stabilizer fifth powers span the symmetric input space \cite{RL}. For qutrits the twelve normalized stabilizer fifth powers span a $12$-dimensional subspace of the $21$-dimensional symmetric space. In their Gram matrix the two other states in the same Pauli basis give zeros and the nine states in the other three bases give entries of magnitude $3^{-5/2}$. The sum of off-diagonal magnitudes in each row is $9\cdot3^{-5/2}=1/\sqrt3<1$, so strict diagonal dominance proves independence. Even the quartic $a(b^3-c^3)$ vanishes on every qutrit stabilizer ray. Vanishing on stabilizer inputs alone therefore leaves possible fourth- and fifth-degree success amplitudes. The restrictions on a physically allowed measurement branch will rule them out.
+
+\section{An adaptive six-copy protocol}\label{sec:protocol}
+Write $\w=e^{2\pi i/3}$, label the qutrit basis by $\F$, and set $X\ket{x}=\ket{x+1}$ and $Z\ket{x}=\w^x\ket{x}$. We give an explicit protocol of Haar-average success $2/5$, derive an input-dependent probability formula and compute its Haar average.
+
+\paragraph{Collective measurement.}
+Measure $X^{\otimes6}$ and $Z^{\otimes6}$. They commute since $\w^6=1$. Record their eigenvalues as $(\w^p,\w^q)$ and reject $(p,q)=(0,0)$. Each of the eight remaining records can be used. To give one fixed choice of corrections, let $F_{y,x}=\w^{xy}/\sqrt3$ and $D\ket{x}=\w^{x^2}\ket{x}$. For $q=0$ take $C_{p,q}=I$ and $k=p$. Otherwise take
+\[
+         C_{p,q}=F D^{-p/q},\qquad k=-q .
+\]
+Apply $C_{p,q}$ to all six systems. The resulting collective eigenvalues are $(\w^k,1)$ with $k\ne0$. Indeed, for $C=FD^u$, $C^\dagger ZC$ is $XZ^u$ up to a cube-root phase, and $C^\dagger XC=Z^{-1}$. The local phase has sixth power one. If $\Pi_{p,q}$ denotes the original joint projector, then
+\[
+ C_{p,q}^{\otimes6}\Pi_{p,q}\psi^{\otimes6}
+     =\Pi_{k,0}(C_{p,q}\psi)^{\otimes6}.
+\]
+This equality keeps the probabilities of the preliminary measurement in the calculation.
+
+\paragraph{Decode four relative coordinates.}
+Let $f=(f_0,f_1,f_2)=C_{p,q}\psi$. In the canonical sector a basis word has label sum zero. Take $t=x_1$ and $a=x_2-t,\ b=x_3-t,\ c=x_4-t,\ d=x_5-t$. Each word is the sum of $(t,t,t,t,t,t)$ and a unique representative
+\[
+                 w(a,b,c,d)=(0,a,b,c,d,-a-b-c-d).
+\]
+The four differences, $t$, and the label sum are invertible linear coordinates on all six sites. After this Clifford relabeling the sum register is fixed, and the $t$ register is in the known Fourier eigenstate. Discarding these two registers leaves the unnormalized amplitude on $w$ equal to
+\begin{equation}
+               \frac1{\sqrt3}\sum_{t\in\F}\w^{kt}
+                       \prod_{m=1}^6 f_{t+w_m}.                         \label{eq:orbit}
+\end{equation}
+In particular, no additional Fourier-outcome probability is incurred.
+
+The label multiplicities of a representative can only be permutations of $600$, $330$, $411$ or $222$: the total number of sites is six and the label sum is zero modulo three. Type $222$ gives zero in Eq.~\eqref{eq:orbit} for both allowed frequencies. Define
+\[
+ V_k(f)=\sum_{t\in\F}\w^{kt} f_{t+1}^{\,3}f_{t-1}^{\,3},
+ \qquad W_k(f)=f_0 f_1 f_2\sum_{t\in\F}\w^{kt} f_t^{\,3}.
+\]
+For type $330$, with missing label $m$, Eq.~\eqref{eq:orbit} is $\w^{-km}V_k(f)/\sqrt3$. For type $411$, with repeated label $m$, it is $\w^{-km}W_k(f)/\sqrt3$. The type $600$ representative will occur only in a discarded record.
+
+\paragraph{Three adaptive measurements.}
+Read the following linear functions of the relative coordinates in sequence:
+\begin{equation}
+ i=d,\qquad
+ j=\begin{cases}b-c&i=0,\\ b+c&i\ne0,\end{cases}
+ \qquad h=\begin{cases}c&i=j,\\ a+c&i\ne j.\end{cases}                \label{eq:tree}
+\end{equation}
+Each is a computational-basis Pauli measurement. After fixing $i,j,h$, the allowed points form an affine line of three labels. Relabel the line as one logical qutrit. The table gives the one value of $h$ to reject for each $i,j$:
+\[
+\begin{array}{c|ccc}
+ &j=0&j=1&j=2\\ \hline
+ i=0&0&1&2\\
+ i=1&1&2&1\\
+ i=2&2&2&1
+\end{array}
+\]
+In each of the two other lines for that $i,j$, one representative has type $222$. The other two both have type $330$ if $i=j$ and type $411$ if $i\ne j$. These assertions can be checked directly: for fixed $d=i$, take $b=j+c$ if $i=0$ and $b=j-c$ otherwise. If $i=j$, set $c=h$ and vary $a$. Otherwise set $a=h-c$ and vary $c$. Substituting the three values in $w(a,b,c,d)$ gives the table.
+
+Permute the $222$ coordinate to zero and the other two to one and two. Apply a diagonal Pauli to equalize their known cube-root phases. All single-qutrit label permutations are affine over $\F$, and a power of $Z$ realizes any required relative cube-root phase on two labels. The output on every nonzero accepted branch is therefore exactly $\N$. There are six accepted type-$330$ lines and twelve type-$411$ lines per canonical sector. Including the probability of the initial syndrome, its contribution for the rotated input $f$ is
+\begin{equation}
+      H_k(f)=6\frac23|V_k(f)|^2+12\frac23|W_k(f)|^2
+             =4|V_k(f)|^2+8|W_k(f)|^2.                              \label{eq:sector}
+\end{equation}
+The success probability for a normalized input is the sum
+\begin{equation}
+   p(\psi)=\sum_{(p,q)\ne(0,0)} H_{k(p,q)}(C_{p,q}\psi).             \label{eq:prob}
+\end{equation}
+
+\paragraph{Universality.}
+It suffices to consider $(p,q)=(1,0),(2,0)$, for which $C_{p,q}=I$. If exactly two components of $\psi$ are nonzero, $V_k$ contains just one nonzero term. With full support, the simultaneous vanishing of $W_1$ and $W_2$ would make the sequence $(f_0^3,f_1^3,f_2^3)$ constant, by Fourier inversion. This would make $f$ proportional to $(1,\w^u,\w^v)$, a stabilizer obtained by applying a diagonal quadratic phase to the uniform superposition. The support-one states are stabilizers. Thus $p(\psi)>0$ on every pure nonstabilizer, proving sufficiency in Theorem~\ref{thm:main}. Success on stabilizer inputs is zero by preservation of stabilizers. For the Strange state $(\ket1-\ket2)/\sqrt2$, both $D$ and $F$ preserve the input ray. Here $W_k=0$ and $|V_k|^2=1/64$, so Eq.~\eqref{eq:prob} gives $p=1/2$.
+
+\paragraph{Haar average.}
+For a Haar-distributed normalized qutrit the coordinate phases kill cross terms between distinct monomials. If $n_0+n_1+n_2=6$, the squared magnitudes have the uniform law on the probability simplex and
+\[
+    \mathbb E\!\left[\prod_{j=0}^2 |f_j|^{2n_j}\right]
+           =\frac{2!\,n_0!n_1!n_2!}{8!}.
+\]
+The three monomials in $V_k$ have multiplicity pattern $330$ and those in $W_k$ have pattern $411$. Consequently $\mathbb E|V_k|^2=3/560$ and $\mathbb E|W_k|^2=1/280$ for $k=1,2$. For every fixed $C_{p,q}$, the rotated \emph{input} is Haar distributed before applying the canonical projector. Equation~\eqref{eq:sector} already includes the projector, and yields the unconditional contribution $1/20$ for each nontrivial syndrome. Summing gives
+\begin{equation}
+                         \mathbb E_\psi\,p(\psi)=\frac{2}{5}.         \label{eq:yield}
+\end{equation}
+
+\paragraph{A target-independent bound and a pointwise comparison.}
+Let $E$ be the success effect of any universal exact protocol with pure nonstabilizer target. Then $0\le E\le I$. Exactness extends to every stabilizer input by continuity: its output must be supported on the target ray or zero, and stabilizer operations cannot produce a pure magic state from stabilizer inputs. Therefore $E$ annihilates each stabilizer sixth power. The twelve powers are linearly independent. Indeed, their normalized Gram matrix has diagonal one, with two zero and nine entries of magnitude $(1/\sqrt3)^6=1/27$ off the diagonal in each row, by mutual unbiasedness of the four Pauli bases. Strict diagonal dominance proves the claim.
+
+The Haar average of $\rho_\psi^{\otimes6}$ is $\Pi_{\rm sym}/28$, since $\dim\Sym^6(\C^3)=28$. The compression of $E$ has at least twelve zero eigenvalues there, and all its eigenvalues are at most one. This gives the target-independent bound $16/28=4/7$. Section~\ref{sec:optimum} obtains the sharp bound for the Norrell target by using the measurement constraints.
+There is also a pointwise comparison. Let $Q$ project, within the symmetric space, onto the orthogonal complement of the twelve stabilizer powers. Every universally exact protocol has its compressed success effect bounded above by $Q$. For our effect $E_0$ one has
+\begin{equation}
+       \tfrac35 Q\ \le\ \Pi_{\rm sym} E_0\Pi_{\rm sym}\ \le\ \tfrac45 Q. \label{eq:pointwise}
+\end{equation}
+Indeed, in a canonical sector there are $20$ type-$330$ representatives and $30$ type-$411$ representatives, by counting words of each type and dividing by three cyclic shifts. Across each type the amplitudes agree up to fixed phases. They therefore define two orthogonal modes, one for each type. Both normalized modes belong to the symmetric sector: a symmetrized sum over all permutations of a fixed $330$ or $411$ word projects to the corresponding mode. All other symmetric vectors in the sector are linear combinations of these modes and the single $600$ mode, by Eq.~\eqref{eq:orbit} and the spanning of the symmetric space by input powers. The protocol keeps $12$ of the $20$ type-$330$ coordinates and $24$ of the $30$ type-$411$ coordinates. Distinct types occur in disjoint accepted records. Thus the two nonzero eigenvalues of the compressed effect per sector are $12/20=3/5$ and $24/30=4/5$. All eight sectors are orthogonal. The resulting kernel inside the symmetric space has dimension twelve and contains all twelve independent stabilizer powers, proving Eq.~\eqref{eq:pointwise}. In particular, on every input our protocol obtains at least $3/5$ of the success probability of any other universally exact six-copy protocol.
+
+\section{Optimal Haar yield over all six-copy stabilizer protocols}
+\label{sec:optimum}
+
+\begin{theorem}\label{thm:optimal}
+Every six-copy stabilizer protocol whose successful output on identical pure inputs is exactly $\N$ has Haar-average success probability at most $2/5$. The protocol in Section~\ref{sec:protocol} attains the bound and succeeds with positive probability on every pure nonstabilizer qutrit.
+\end{theorem}
+
+We give a computer-assisted proof. A collective measurement preserves both the Haar objective and positive coverage. We bound every subsequent circuit by optimizing its exact success branches over finite adaptive measurement trees. The explicit protocol attains the resulting bound.
+
+\paragraph{The collective measurement preserves the objective.}
+Write $S=\Sym^6(\C^3)$ and let $P_\eta$ be the nine joint collective projectors. Both collective operators preserve $S$. Their projectors commute with $\Pi_S$, so the dephasing map $\Delta(B)=\sum_\eta P_\eta B P_\eta$ fixes $\Pi_S$. If $\mathcal E$ is the original success map, Haar integration gives $\mathcal E(\Pi_S)=28\bar p\rho_N$. For a normalized input power $\rho$ each $P_\eta\rho P_\eta\le\Pi_S$. Positivity then implies that every $\mathcal E(P_\eta\rho P_\eta)$ is supported on the target ray. Measuring the sector first preserves exactness and gives precisely the same Haar average, since $\mathcal E(\Delta(\Pi_S))=\mathcal E(\Pi_S)$.
+
+Universality survives this measurement as well. For every vector $v$ and positive operator $B$, Cauchy--Schwarz applied to $\sum_\eta B^{1/2}P_\eta v$ gives $\langle v,Bv\rangle\le9\langle v,\Delta(B)v\rangle$. Consequently $p_{\rm new}(\psi)\ge p_{\rm old}(\psi)/9$ for each input, although equality of the two probabilities is only needed after Haar averaging. Finally, every nonzero refined success map $K$ satisfies $KS\subseteq\C\N$ by positivity of the summands of $\mathcal E(\Pi_S)$. On a stabilizer input its output must also be a stabilizer or zero, so $K$ kills every stabilizer power.
+
+In each nontrivial sector $P_\eta S$ has dimension three by the mode decomposition in Section~\ref{sec:protocol}. The trivial sector thus has dimension $28-8\cdot3=4$ inside $S$. Its yield vanishes for the following reason. For each of the four single-qutrit Pauli bases choose a Clifford $C$ taking the computational basis to it and put
+\[
+   g_C=C^{\otimes6}\,3^{-1/2}\sum_{j=0}^2\ket j^{\otimes6}.
+\]
+These vectors lie in the trivial sector. Conjugating the collective Weyls permutes them up to local phases whose sixth powers are one. Each $g_C$ belongs to the span of stabilizer powers. For distinct bases, mutual unbiasedness gives $|\langle g_C,g_{C'}\rangle|\le 9/(3\cdot3^3)=1/9$. Their Gram matrix is strictly diagonally dominant, so they span the trivial symmetric sector. Every successful $K$ kills them. The eight nontrivial sectors are Clifford-equivalent by the rotations of Section~\ref{sec:protocol} and transversal parity $\ket j\mapsto\ket{-j}$. It suffices to bound the unconditional contribution of $(k,q)=(1,0)$.
+
+\begin{lemma}\label{lem:tree}
+After decoding a nontrivial collective sector, every productive refined branch of an operational stabilizer circuit contains exactly three Pauli measurements that reduce the rank of its current input code. Each is an eigenspace measurement of a nontrivial Pauli on the logical qutrits then present. The other steps consist of Clifford encodings, input-independent random outcomes and classical control. The terminal correction on the remaining logical qutrit is Clifford.
+\end{lemma}
+\begin{proof}
+A branch is productive if it succeeds with nonzero probability on a promised input. Refine mixed stabilizer preparations into pure preparations. Keep discarded registers isolated. At termination measure every register except the designated output in the computational basis, even if the circuit has already declared success, and append each outcome to the history. Refining a discard preserves the success probability. Positivity and the pure target ensure exactness on every surviving refined outcome.
+
+Track the branch operator $K_h$ on the \emph{entire} decoded sector $H_4=(\C^3)^{\otimes4}$, including its action outside the three-dimensional symmetric promise. With $H_m=(\C^3)^{\otimes m}$ and $H_0=\C$, maintain
+\[
+    K_h=\alpha_h V_h R_h,\qquad
+    R_h:H_4\longrightarrow H_m,\qquad R_hR_h^\dagger=I_{H_m}.
+\]
+Here $\alpha_h\ne0$ on a surviving branch, and $V_h$ is a Clifford encoding of all $m$ logical qutrits into the physical registers. Thus $V_h$ can be written as a Clifford $U_h$ applied after adjoining fixed zero ancillas. The equality $R_hR_h^\dagger=I$ says that the remaining logical space is the full range of $R_h$. Work in the decoded frame. Initially $m=4$, $R_h=I$ and $V_h=I$. Physical Cliffords and additional stabilizer ancillas update $V_h$.
+
+Pull the next measured Pauli through $U_h$ and write it as $L\otimes A$. If $A$ preserves the fixed ancilla ray, its phase only relabels outcomes. A scalar $L$ is deterministic. Otherwise an outcome measures a nontrivial logical Pauli on $H_m$. Let $D_j:H_m\to H_{m-1}$ be its eigenprojection followed by a Clifford decoding of that eigenspace. Since $D_jD_j^\dagger=I_{H_{m-1}}$, replacing $R_h$ by $D_jR_h$ preserves the displayed invariant and divides the rank of $K_h$ by three. This rank is defined on $H_4$, even if that outcome occurs with certainty on the promised inputs at this node.
+
+If $A$ shifts the fixed ancilla coordinate by $a\ne0$, the three ancilla states $A^t\ket{0^r}$ are orthogonal. Expanding the spectral projector shows that every outcome $j$ has probability $1/3$ for every normalized logical input. After removal of the factor $1/\sqrt3$, its isometry acts as
+\[
+    \ket\phi\longmapsto 3^{-1/2}\sum_{t\in\F}
+          \w^{q(t)-jt}L^t\ket\phi\otimes\ket{ta},
+\]
+where $q$ is quadratic. To realize this isometry, prepare a Fourier ancilla with the indicated quadratic phase, use it to control $L^t$, and map its label $t$ to $ta$ by a linear change of coordinates. The controlled shift is linear and the controlled phase bilinear, so these gates are Clifford. This is the ancilla identity of Heimendahl, Heinrich and Gross \cite[Lemma 8 and Theorem 4]{HHG}. The new branch has $\alpha_{hj}=\alpha_h/\sqrt3$ up to phase and the same $R_h$. After pulling back the known Clifford encoding in each child, every random outcome leaves the same logical vector $R_h\ket\xi$ for any sector input $\ket\xi\in H_4$. The three children thus have the same conditional input ensemble. Each child can choose its own adaptive continuation on that ensemble, whose Haar contribution is bounded by the best continuation available there. Averaging over the three outcomes preserves this bound.
+
+At a terminal history the measured registers occupy a fixed computational word $g$. Therefore $\ran K_h\subseteq\C^3_{\rm out}\otimes\C\ket g$. Since $R_h$ is onto, this inclusion holds for $\ran V_h$, so $3^m\le3$. For $m=0$ the image of $V_h$ is a stabilizer ray and cannot produce the magic target. For $m=1$ the image is the whole of $\C^3_{\rm out}\otimes\C\ket g$. The encoded logical $X$ and $Z$ are physical Weyls preserving this image. Their factors on the measured registers fix $\ket g$ up to phase. Their restrictions to the output hence form a Weyl pair with the logical commutation relation. The resulting one-qutrit decoding normalizes the Pauli group and is Clifford. This proves the claim also when success was declared before the garbage readout.
+\end{proof}
+
+For the upper bound, optimize over trees that may have zero success on some promised inputs. A mixture of their Haar contributions is bounded by its best component. At a node this also bounds an input-independent random choice among adaptive continuations, even if some individual continuations lose universal coverage. For continuous random seeds, exactness holds on a common full-measure set of seeds by positivity on a countable dense set of inputs and continuity. For unbounded running time, reject histories still running at step $b$, apply the bound to each finite truncation and let $b$ increase. Heralded success is the increasing union of its finite terminating records. The attainable construction in Section~\ref{sec:protocol} supplies universality separately.
+
+\paragraph{Sector modes and the leaf test.}
+Use the relative words from Eq.~\eqref{eq:orbit} to define three columns indexed by $x\in\F^4$. Put $u=\ket{0000}$. On a $330$ word with missing label $m$ put $v(x)=\w^{-m}$, and on a $411$ word with repeated label $m$ put $w'(x)=\w^{-m}$. Set all other entries of $v,w'$ to zero. The three columns are orthogonal, with squared norms $1,20,30$. Equation~\eqref{eq:orbit} and symmetrization of each type show they span $P_{1,0} S$. The unconditional Haar operator in this sector is
+\begin{equation}
+ \frac1{28}\left(uu^\dagger+\frac{vv^\dagger}{20}
+                      +\frac{w'w'^\dagger}{30}\right). \label{eq:sectorhaar}
+\end{equation}
+The mode $u$ is a stabilizer, so a compatible nonzero winning leaf must kill it. The other two images must both belong to a single Clifford image of $\C\N$, allowing either column to be zero. This tests exactness on the full symmetric sector. For the upper bound we may accept every compatible leaf, even if a particular choice of tree fails on some inputs.
+
+There are 36 possible nonzero output rays before the final Clifford. Nine are supported on two coordinates, with relative phase $1,\w$ or $\w^2$. The other 27 are permutations of $(-2,1,1)$ with arbitrary relative cube-root phases. For completeness, a one-qutrit Clifford either preserves the computational Pauli direction and is monomial, or is a product $M_1FM_2$ with monomial Cliffords $M_i$. This follows by eliminating the nonzero off-diagonal pivot in its $2\times2$ symplectic matrix using triangular matrices. A monomial Clifford permutes the coordinates and supplies quadratic phases. Applying $F$ to each of the nine two-coordinate rays yields one large entry with relative factor $-2$ up to cube-root phase. Conversely every indicated permutation is affine and a diagonal quadratic realizes any pair of relative cube-root phases. This proves the orbit description.
+
+\paragraph{Exact maximization.}
+At a node with $n$ logical qutrits write $B=(u,v,w')$ for the three current unnormalized columns. There are $(3^{2n}-1)/2$ projective Pauli directions $d=(r,s)$ up to nonzero scalar, representing $X^r Z^s$. Each has three outcomes $j\in\F$. If $r=0$, form $B_j$ by keeping the rows $s\cdot x=j$ and eliminating a pivot coordinate. If $r\ne0$, use one coordinate where $r$ is nonzero as pivot and let $b$ range over vectors with that coordinate zero. Set
+\begin{equation}
+ B_j(b)=\sum_{t=0}^2
+     \w^{t(j-s\cdot b)-\binom t2 s\cdot r}\,B(b+tr).
+ \label{eq:decode}
+\end{equation}
+The coefficient is the bra of the $\w^j$ eigenstate of $X^r Z^s$ on this three-point orbit, with the common factor $1/\sqrt3$ suppressed. The chosen identification of the output basis is a Clifford decode by a linear coordinate change, diagonal quadratic phase and single-site Fourier transform. Hence enumerating all subsequent logical Pauli directions in this frame exhausts all physical continuations. In particular the forbidden column $u$ remains zero or supported at one coordinate throughout.
+
+Set $T_1(B)=0$ if the leaf fails the test above. Otherwise put $T_1(B)=3\|v\|^2+2\|w'\|^2$. For $n=2,3,4$ use
+\begin{equation}
+ T_n(B)=\max_{d=(r,s)} c(r)\sum_{j=0}^2 T_{n-1}(B_j),
+ \qquad c(0)=3,\qquad c(r)=1\ (r\ne0).
+ \label{eq:bellman}
+\end{equation}
+The maximum at each child may depend on every preceding outcome. By induction the sector contribution at the root is $T_4/(28\cdot60\cdot 3^3)$. The factor 60 converts $1/20,1/30$ in Eq.~\eqref{eq:sectorhaar} to the leaf weights $3,2$. For example, take an accepted leaf whose three logical measurements include $f$ nondiagonal directions. Its stored columns $v,w'$ omit $f$ factors of $1/\sqrt3$, so its unconditional Haar contribution is
+\[
+  \frac{3^{-f}}{28}\left(\frac{\|v\|^2}{20}+\frac{\|w'\|^2}{30}\right)
+    =\frac{3^{3-f}T_1(B)}{28\cdot60\cdot3^3}.
+\]
+Each of the $3-f$ diagonal measurements multiplies the integer score by $3$, giving this leaf a contribution of $3^{3-f}T_1(B)$ to the score of its tree at the root.
+
+The following table lists the result of Eq.~\eqref{eq:bellman} for each possible first direction, grouped by its final integer score. Each entry counts first directions after full adaptive optimization of their descendants. At the next two levels the calculation admits all 364 and 40 directions, respectively.
+\begin{center}
+\begin{tabular}{r|rrrrrrr}
+Score & 828 & 864 & 1008 & 1080 & 1116 & 1134 & 1170\\
+Directions & 270 & 360 & 540 & 540 & 45 & 540 & 300\\[3pt]
+Score & 1188 & 1404 & 1440 & 1512 & 2052 & 2268 & \\
+Directions & 45 & 360 & 120 & 120 & 25 & 15 &
+\end{tabular}
+\end{center}
+The 40 diagonal first directions occupy the final two score classes. The 15 maximizers have a direct description. Equation~\eqref{eq:tree} starts by comparing the labels on two physical inputs. Input permutations fix the symmetric space pointwise and send this check to each of the $\binom62=15$ pairwise differences. These give distinct projective directions on the collective sector. Indeed, if two such differences agreed up to sign on the zero-sum words, their difference after sign adjustment would be a multiple of the all-ones vector. It has at most four nonzero entries and hence must be zero. The count of 15 exhausts the maximizers. The 3,240 directions having nonzero shift have maximum 1512. The accompanying C++17 verifier visits all 3,280 roots directly, using pairs of integers for $a+b\w$ and squared norm $a^2-ab+b^2$. A second implementation forms the Pauli projectors independently and evaluates the columns at the two primitive cube roots in $\mathbb F_{8191}$. It computes Clifford rays by group closure. The product of the two evaluations recovers each squared norm exactly, since at a leaf each coefficient is a sum of at most 27 roots of unity and $27^2<8191$. A false positive for orbit membership modulo the prime could only raise the upper bound. For this check alone, permutations of the six input positions reduce the roots to 38 orbits. They fix $S$ pointwise and act on relative labels by an invertible linear map $A$ with an additional linear phase from the common shift, so they map Pauli directions as $(r,s)\mapsto(Ar,A^{-T}s)$ up to outcome relabeling. The two implementations return the same entire histogram.
+
+As checks on scale, the best sector contribution is $2268/45360=1/20$, and the explicit tree attains that value. Summing over the eight nontrivial sectors gives $8/20=2/5$, proving Theorem~\ref{thm:optimal}.
+
+\section{Five copies cannot suffice}\label{sec:lower}
+We use $X\ket{x}=\ket{x+1}$ and $Z\ket{x}=\w^x\ket{x}$. For a single qutrit put $W_{p,q}=\w^{pq/2}X^pZ^q$, and use tensor products of these operators on multiple qutrits. The symplectic form is $[(p,q),(p',q')]=qp'-pq'$, summed over sites. On commuting labels $W_vW_w=W_{v+w}$. A stabilizer code is a joint eigenspace of a commuting group of Weyl operators. Its label space $L$ is isotropic, with a linear eigenvalue exponent $\lambda:L\to\F$. On $n$ qutrits the projector and its rank are \cite{GNW}
+\begin{equation}
+ P_{L,\lambda}=3^{-\dim L}\sum_{v\in L}\w^{-\lambda(v)}W_v,
+ \qquad \mathrm{rank}\,P_{L,\lambda}=3^{n-\dim L}.                    \label{eq:proj}
+\end{equation}
+
+\begin{lemma}\label{lem:branch}
+If a five-copy protocol universally produces a fixed pure nonstabilizer qutrit, there is a rank-three stabilizer code projector $P$ on the five inputs such that
+\[
+    \dim\bigl(P\Sym^5(\C^3)\bigr)=1,\qquad P\ket{s}^{\otimes5}=0
+    \quad\text{for every single-qutrit stabilizer }s .
+\]
+\end{lemma}
+\begin{proof}
+Refine a successful classical record by measuring each discarded quantum register in the computational basis. A branch with one output qutrit is now described by a single linear map $K$. Its Choi vector is obtained by acting with the branch on one half of each of five qutrit Bell pairs. It is a stabilizer vector up to a scalar, or zero. At this fixed input and output size there are only finitely many projective stabilizer Choi vectors. Grouping proportional maps therefore gives a finite Kraus description of the success map, also for randomized choices or a sum over arbitrarily many finite terminating records.
+
+For each input, a positive sum of output projectors supported on a single ray has every nonzero summand on that ray. Choose one of these $K$ that acts nontrivially on at least one input power. For each linear functional $\ell$ vanishing on the target, $\ell(K\psi^{\otimes5})$ is a homogeneous polynomial. It vanishes on all nonstabilizer rays, hence identically. In particular $K s^{\otimes5}=0$ for each stabilizer $s$, since a refined stabilizer branch can only send it to a stabilizer ray or zero. The powers $\psi^{\otimes5}$ span $\Sym^5(\C^3)$, so the image of this subspace under $K$ is one-dimensional.
+
+The input marginal of the Choi projector is proportional to $(K^\dagger K)^T$. In the stabilizer group average for the Choi vector, partial trace retains precisely those terms supported on the input. These form a subgroup. Its phased average is a code projector, and complex conjugation preserves stabilizer codes. Consequently $K^\dagger K=\gamma P$ with $\gamma>0$ and $P$ a stabilizer code projector. Its rank is a power of three and at most three. If it had rank one, the image of $K$ would be a stabilizer ray, as a computational basis input has nonzero image. Hence $\mathrm{rank}\,P=3$, and $L$ in Eq.~\eqref{eq:proj} has dimension four. Finally $K=KP$ and $K$ is injective on $\ran P$, so projection by $P$ has the asserted image dimension and kernel on the input powers.
+\end{proof}
+The reduction of distillation to a measured stabilizer code is standard. Campbell and Browne developed it for qubits \cite{CB}. Heimendahl, Heinrich and Gross gave a prime-dimensional normal form for stabilizer operations \cite[Theorem 4]{HHG}. Zurel, Jana and de Silva gave a reduction for odd-prime distillation at fixed input and conditional fidelity \cite[Appendix A]{Zurel}. Balada Gaggioli and Mare\v{c}ek use a branch-to-code reduction and exhaustive search for fault suppression with noisy qubit $T$ inputs \cite{BM}. The branch argument above retains one fixed operator as the unknown input varies, as required here.
+
+\begin{lemma}\label{lem:four}
+For each of the four Pauli directions $d=(1,0),(0,1),(1,1),(1,-1)$ there is a check $u_d\otimes d=(u_{d,1}d,\ldots,u_{d,5}d)\in L$ such that
+\begin{equation}
+        \sum_i u_{d,i}=0,\qquad \lambda(u_d\otimes d)\ne0,\qquad
+        u_d\cdot u_e=0\ \text{if }d\ne e.                          \label{eq:checks}
+\end{equation}
+\end{lemma}
+\begin{proof}
+Fix $d$, let $s_j$ be the $\w^j$ eigenstate of $W_d$, and write $H_d=\{u:u\otimes d\in L\}$ and $\sigma(u)=\sum_i u_i$. A local Weyl not parallel to $d$ has zero expectation on $s_j$, since conjugating it by $W_d$ multiplies it by a nontrivial phase. Thus
+\[
+       \bra{s_j}^{\otimes5}P\ket{s_j}^{\otimes5}
+          =3^{-4}\sum_{u\in H_d}\w^{j\sigma(u)-\lambda(u\otimes d)} .
+\]
+By Lemma~\ref{lem:branch} this vanishes for all three $j$. If the restriction of $\lambda(\,\cdot\,\otimes d)$ vanished on the kernel of $\sigma|_{H_d}$, it would equal $j\sigma$ on $H_d$ for some $j$. The sum for that $j$ would be $|H_d|/3^4>0$. This gives the first two assertions. Finally $(u_d\cdot u_e)[d,e]=0$ by commutation in $L$, while $[d,e]\ne0$ for different directions.
+\end{proof}
+
+\begin{proof}[Proof of the lower bound in Theorem~\ref{thm:main}]
+It suffices to exclude five copies, since a smaller protocol could discard the remaining copies. Apply Lemma~\ref{lem:four}. If its four checks are independent they span $L$. Their coordinate sums vanish, so both $X^{\otimes5}$ and $Z^{\otimes5}$ commute with $P$. Both preserve the symmetric subspace and therefore its nonzero one-dimensional image under $P$. This is impossible since $Z^{\otimes5}X^{\otimes5}=\w^5 X^{\otimes5}Z^{\otimes5}$ and $\w^5\ne1$.
+
+Otherwise take a nonzero relation $\sum_dt_du_d\otimes d=0$. Contract against $u_e$ in the first factor for each participating $e$. Equation~\eqref{eq:checks} removes the other terms, giving $u_e\cdot u_e=0$. Each nonzero entry in $\F$ squares to one, so exactly three of the five entries are nonzero. Their sum vanishes, so all three have the same sign. Two distinct triples in five positions meet in one or two positions, which rules out orthogonality of their signed indicators. All participating checks thus use the same triple, and at least two distinct directions participate. Their span contains the whole plane of collective Weyls on that triple. The eigenvalue exponent on the plane is nonzero by Eq.~\eqref{eq:checks}.
+
+Relabel the triple as the first three inputs. A common single-qutrit Clifford change of basis on them takes the kernel direction of the exponent to $Z$, and a complementary direction to $X$ up to sign. This uses the symplectic action of the single-qutrit Clifford group. Any local Weyl phase introduced by this conjugation cubes to one on the triple. In the new basis $P$ requires eigenvalue $1$ for $Z^{\otimes3}$ and $\w^k$ for $X^{\otimes3}$, with $k=1$ or $2$.
+
+Let $(a,b,c)$ denote the amplitudes in this basis. The $Z$ projection keeps $000,111,222$ and the six permutations of $012$. The six latter words form two cyclic orbits under $X^{\otimes3}$. All their amplitudes are $abc$, so the nontrivial $X$ projection kills both orbits. The remaining three words yield
+\begin{equation}
+ G_k=3^{-1/2}\sum_{j=0}^2\w^{-kj}\ket{jjj},\qquad
+ f=3^{-1/2}(a^3+\w^k b^3+\w^{2k}c^3).                           \label{eq:collapse}
+\end{equation}
+The joint projection of the triple is $fG_k$, where $G_k$ is a stabilizer and $f$ is a nonzero cubic in the original amplitudes after the fixed basis change.
+
+The range of $P$ lies in this joint eigenspace. Inserting the joint projection before $K=KP$ therefore gives
+\[
+                 K\psi^{\otimes5}=f(\psi)\, B\psi^{\otimes2},
+\]
+where $B$ is a fixed stabilizer branch using $G_k$ (with the basis change undone) as a free ancilla. For each target-annihilating linear functional $\ell$, the product $f(\psi)\ell(B\psi^{\otimes2})$ vanishes identically. The polynomial ring is an integral domain, so $\ell(B\psi^{\otimes2})$ vanishes identically as well, including at the zeros of $f$. Hence the image of every square under $B$ lies on the target ray or is zero, and some square has nonzero image. Since $B$ is free, it must annihilate $s^{\otimes2}$ at every stabilizer $s$, independently of the value of $f(s)$.
+
+The nine flat stabilizer rays $(1,\w^i,\w^j)$ already have squares spanning $\Sym^2(\C^3)$. Indeed, the monomials $a^2,ab,ac,b^2,bc,c^2$ evaluate to six distinct characters of $(i,j)\in\F^2$. Their linear independence rules out a nonzero quadratic vanishing at all nine points. It follows that $B$ annihilates every square, the required contradiction.
+\end{proof}
+
+\section{Pure inputs on several qutrits}
+\begin{corollary}
+For each fixed $h\ge1$, six copies of an unknown pure nonstabilizer state on $h$ qutrits are necessary and sufficient for universal exact concentration to one Norrell qutrit.
+\end{corollary}
+\begin{proof}
+We first show that a single copy can be projected onto a pure nonstabilizer qutrit on some stabilizer measurement branch. Reichardt gave a corresponding pure-state reduction for qubits \cite[Appendix B]{Reichardt}. Put $D=3^h$. Orthogonality of the Weyl operator basis and purity give $\sum_v|\langle W_v\rangle|^2=D$. If all expectation magnitudes belonged to $\{0,1\}$, exactly $D$ Weyl labels would have the input as an eigenvector. These labels form a subgroup and commute because their scalar commutators fix the input. A commuting group of $D$ labels specifies a one-dimensional joint eigenspace, making the input a stabilizer. Thus some $W$ has expectation of magnitude strictly between zero and one. A Clifford change of basis takes it to $Z$ on the first site up to phase.
+
+Any affine line of computational labels in $\F^h$ can be selected by an affine Clifford relabeling followed by measurements of $h-1$ coordinates. Suppose each such restriction is zero or a single-qutrit stabilizer. The computational probabilities of a single-qutrit stabilizer are supported on one point or uniform on all three. Every pair of support points then has equal probability and forces the third point on its line into the support. Translate the support to contain zero. It is then closed under negation, and the third point through $x,y$ is $-x-y$ for $x\ne y$. This also gives closure under addition, so the original support is affine. The first coordinate of a uniform affine distribution is fixed or uniform on $\F$, forcing $|\langle Z_1\rangle|$ to be one or zero. This contradicts the choice of $W$.
+
+For a fixed $h$ the required Clifford and line settings range over a finite set. Choose a setting at random with full support, require the same selected line for all six copies and apply the protocol of Section~\ref{sec:protocol} to the six surviving identical qutrits. Every successful output is $\N$, and at least one setting succeeds with positive probability for every allowed input. Necessity follows by specializing the source to a single unknown qutrit tensored with $h-1$ known stabilizer ancillas.
+\end{proof}
+
+\section{Discussion}
+The threshold characterizes copy number for a positive-probability branch. Continuity at the stabilizer rays precludes a uniform positive lower bound on success over all pure nonstabilizers. Theorem~\ref{thm:optimal} determines the optimal Haar average for a single-qutrit source and a fixed Norrell target. For individual inputs the pointwise comparison in Eq.~\eqref{eq:pointwise} allows another protocol to have a larger success probability. Establishing a pointwise optimum would require a separate result. The optimal success probabilities at fixed distance from the stabilizer rays remain open. A second question is which other fixed single-qutrit targets admit a matching six-copy protocol. Theorem~\ref{thm:main} provides the lower bound for each such target.
+
+\paragraph{Verification.}
+The copy threshold has an analytic proof. The sharp Haar upper bound uses the finite integer calculation in Section~\ref{sec:optimum}. The accompanying Python programs check all 27 affine lines in each canonical sector and their exact Haar contributions, exhaust the restricted affine measurement trees, and enumerate the 3,370 ordered quadruples of commuting projective checks satisfying the zero-sum condition in five positions. Ten have span dimension two, 480 have dimension three and 2,880 have dimension four. Each enumerated object specifies four candidate checks. A separate gate-matrix calculation verifies the 144 accepted records of the yield protocol. 
+
+\paragraph{Research direction and use of AI.}
+Dr Richard Clarke selected the qutrit concentration problem, asked whether fewer copies or a higher success probability were possible, and requested attempts to refute the proofs and a search for earlier results. He is the contact for questions and corrections. OpenAI Codex developed the protocols and mathematical arguments, wrote the manuscript and verification programs, searched the literature and ran the computational checks described here. The companion project is designated for release at \href{https://github.com/richardcharlesclarke/six-copy-qutrit-concentration}{Source and verification programs}. Its README gives instructions for reproducing the calculation. The file \emph{process/USER-PROMPTS.md} records Clarke's research prompts. In a technical model review of the preceding manuscript, Anthropic's Claude Opus 5.5 recorded its own approach before seeing the paper or its proposed optimum, independently implemented the optimization, reproduced the score distribution across all 3,280 first measurements up to a common integer scale, and reported that the $2/5$ bound survived its checks (\emph{review/claude-review.md}).
+
+\begin{thebibliography}{99}
+\bibitem{RL} J. Rizzo and L. Leone, \emph{Universal magic state concentration}, arXiv:2608.13376v2 (2026). \href{https://arxiv.org/abs/2608.13376}{Preprint}.
+\bibitem{Zhang} Y. Zhang, \emph{Eight-copy universal CCZ concentration beyond the two-thirds candidate optimum} (2026). \href{https://zenodo.org/records/23032999/files/eight-copy-ccz-concentration.pdf}{Archived manuscript}, no.\ 19 in the \href{https://doi.org/10.5281/zenodo.23032999}{Zenodo collection}. \href{https://yuxuanzhang1995.github.io/agentic-research/eight-copy-ccz-concentration/}{Author page}.
+\bibitem{BM} L. Balada Gaggioli and J. Mare\v{c}ek, \emph{The limits of magic-state distillation}, arXiv:2610.31115 (2026). \href{https://arxiv.org/abs/2610.31115}{Preprint}.
+\bibitem{Veitch} V. Veitch, S. A. H. Mousavian, D. Gottesman and J. Emerson, \emph{The resource theory of stabilizer quantum computation}, New J. Phys. \textbf{16}, 013009 (2014). \href{https://doi.org/10.1088/1367-2630/16/1/013009}{DOI}.
+\bibitem{Prakash} S. Prakash, \emph{Magic state distillation with the ternary Golay code}, Proc. R. Soc. A \textbf{476}, 20200187 (2020). \href{https://doi.org/10.1098/rspa.2020.0187}{DOI}.
+\bibitem{DH} H. Dawkins and M. Howard, \emph{Qutrit Magic State Distillation Tight in Some Directions}, Phys. Rev. Lett. \textbf{115}, 030501 (2015). \href{https://doi.org/10.1103/PhysRevLett.115.030501}{DOI}.
+\bibitem{Anwar} H. Anwar, E. T. Campbell and D. E. Browne, \emph{Qutrit magic state distillation}, New J. Phys. \textbf{14}, 063006 (2012). \href{https://doi.org/10.1088/1367-2630/14/6/063006}{DOI}.
+\bibitem{GNW} D. Gross, S. Nezami and M. Walter, \emph{Schur--Weyl duality for the Clifford group with applications: property testing, a robust Hudson theorem, and de Finetti representations}, Commun. Math. Phys. \textbf{385}, 1325--1393 (2021). \href{https://doi.org/10.1007/s00220-021-04118-7}{DOI}.
+\bibitem{CB} E. T. Campbell and D. E. Browne, \emph{On the structure of protocols for magic state distillation} (2009). \href{https://arxiv.org/abs/0908.0838}{arXiv:0908.0838}.
+\bibitem{HHG} A. Heimendahl, M. Heinrich and D. Gross, \emph{The axiomatic and the operational approaches to resource theories of magic do not coincide}, J. Math. Phys. \textbf{63}, 112201 (2022). \href{https://doi.org/10.1063/5.0085774}{DOI}.
+\bibitem{Zurel} M. Zurel, S. Jana and N. de Silva, \emph{High-threshold magic state distillation with quantum quadratic residue codes}, Quantum Sci. Technol. \textbf{11}, 045052 (2026). \href{https://doi.org/10.1088/2058-9565/aea362}{DOI}.
+\bibitem{Reichardt} B. W. Reichardt, \emph{Improved magic states distillation for quantum universality}, Quantum Inf. Process. \textbf{4}, 251--264 (2005). \href{https://doi.org/10.1007/s11128-005-7654-8}{DOI}.
+\end{thebibliography}
+\end{document}

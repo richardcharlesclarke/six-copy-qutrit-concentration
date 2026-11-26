@@ -1,0 +1,65 @@
+Clean extraction verification, 26 November 2026
+Command: python3 verification/reproduce.py --all
+Python 3.12.0, NumPy 2.4.4, Apple clang version 21.0.0 (clang-2100.1.1.101), Darwin arm64
+Exit status: 0
+
+=== verify_all_paulis (C++17) ===
+score	diagonal	nondiagonal
+828	0	270
+864	0	360
+1008	0	540
+1080	0	540
+1116	0	45
+1134	0	540
+1170	0	300
+1188	0	45
+1404	0	360
+1440	0	120
+1512	0	120
+2052	25	0
+2268	15	0
+Best sector score: 2268 / (27 * 1680)
+Eight-sector Haar yield: 18144 / 45360
+
+=== verify_weyl_flags (C++17) ===
+h 0 cumulative spaces 40 live 30 leaves 270 parents 130
+h 1 cumulative spaces 4720 live 1540 leaves 7510 parents 7680
+h 2 cumulative spaces 131080 live 33895 leaves 74920 parents 173670
+rank 2 parents 173670 top 132
+rank 1 parents 3280 top 288
+first-check score histogram (score:count)
+276:270 288:360 336:540 360:540 372:45 378:540 390:300 396:45 468:360 480:120 504:120 684:25 756:15 
+eligible characters 2387840
+best canonical score /15120: 756 (40% threshold 756)
+
+=== verify_yield.py ===
+Canonical sector k=1: 12 type-411 leaves, 6 type-330 leaves, Haar contribution 1/20.
+Canonical sector k=2: 12 type-411 leaves, 6 type-330 leaves, Haar contribution 1/20.
+Eight syndrome sectors give 2/5; restricted tree optimum verified.
+
+=== verify_lower_bound.py ===
+Verified both nontrivial triple-projection outcomes on all computational words.
+4 copies: 13 balanced rays; counts by span dimension
+  all {2: 4, 3: 48}
+  admitting a nonzero syndrome on each chosen check {3: 48}
+5 copies: 40 balanced rays; counts by span dimension
+  all {2: 10, 3: 480, 4: 2880}
+  admitting a nonzero syndrome on each chosen check {3: 480, 4: 2880}
+
+=== check_projectors.py ===
+Integer score -> multiplicity across all root directions
+[(828, 270), (864, 360), (1008, 540), (1080, 540), (1116, 45), (1134, 540), (1170, 300), (1188, 45), (1404, 360), (1440, 120), (1512, 120), (2052, 25), (2268, 15)]
+
+=== verify_sector_matrices.py ===
+144 accepted records verified on the full symmetric subspace.
+Haar mean 0.400000000000. Strange-state success 0.5.
+Symmetric-space eigenvalues 0, 3/5 and 4/5 with multiplicities 12, 8 and 8.
+
+=== check_normal_form.py ===
+1 logical, 2 ancillas: 1092 outcomes, error 0.00e+00
+2 logical, 1 ancillas: 1092 outcomes, error 0.00e+00
+129600 refined terminal branches: {'zero': 12284, 'rank-one stabilizer': 75744, 'scaled Clifford': 41572}, error 3.33e-15
+Canonical collective-sector projector discrepancy: 4.01e-16
+Trivial sector spanned by four stabilizer sums. Projector discrepancy: 3.26e-15
+
+Verified 13 score classes, 3280 directions, Haar mean 2/5.

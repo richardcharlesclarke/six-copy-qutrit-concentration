@@ -1,0 +1,83 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "name": "Optimal copy number and Haar yield for exact qutrit magic concentration",
+  "description": "Computer-assisted proof of the six-copy threshold and sharp Haar-average success probability 2/5 for universal exact concentration of one unknown pure qutrit state into a Norrell state using operational stabilizer circuits.",
+  "inLanguage": "en",
+  "version": "1.0.0",
+  "keywords": [
+    "qutrit",
+    "Norrell state",
+    "quantum information",
+    "magic state concentration",
+    "stabilizer protocol",
+    "Haar average",
+    "computer-assisted proof"
+  ],
+  "contributor": {
+    "@type": "Role",
+    "roleName": "Research direction and correspondence",
+    "contributor": {
+      "@type": "Person",
+      "name": "Richard Clarke",
+      "honorificPrefix": "Dr",
+      "email": "richardcharlesclarke@gmail.com"
+    }
+  },
+  "encoding": [
+    {
+      "@type": "MediaObject",
+      "encodingFormat": "application/pdf",
+      "contentUrl": "paper/six-copy-qutrit-concentration.pdf"
+    },
+    {
+      "@type": "MediaObject",
+      "encodingFormat": "application/x-tex",
+      "contentUrl": "paper/six-copy-qutrit-concentration.tex"
+    }
+  ],
+  "hasPart": [
+    {
+      "@type": "SoftwareSourceCode",
+      "name": "Exhaustive integer upper-bound verifier",
+      "programmingLanguage": "C++17",
+      "url": "verification/verify_all_paulis.cpp"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Reproducibility instructions",
+      "url": "verification/REPRODUCE.md"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Human research prompt record",
+      "url": "process/USER-PROMPTS.md"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Research path",
+      "url": "process/RESEARCH-PATH.md"
+    },
+    {
+      "@type": "Dataset",
+      "name": "Optimal Haar probability and score histogram",
+      "encodingFormat": "application/json",
+      "url": "verification/certificate.json"
+    },
+    {
+      "@type": "Dataset",
+      "name": "Matched scores for all 3280 first measurement directions",
+      "encodingFormat": "text/tab-separated-values",
+      "url": "review/direction-comparison.tsv"
+    }
+  ],
+  "review": {
+    "@type": "Review",
+    "name": "Independent technical model review of the six-copy Haar optimum",
+    "reviewBody": "Claude Opus 5.5 reported SOUND after an independent implementation and analytic review. This is a technical model review.",
+    "url": "review/claude-review.md"
+  },
+  "datePublished": "2026-11-26",
+  "url": "https://github.com/richardcharlesclarke/six-copy-qutrit-concentration/releases/tag/v1.0.0",
+  "license": "https://creativecommons.org/publicdomain/zero/1.0/"
+}

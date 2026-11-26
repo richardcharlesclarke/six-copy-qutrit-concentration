@@ -1,0 +1,105 @@
+{
+  "input": {
+    "dimension": 3,
+    "copies": 6,
+    "ensemble": "Haar-distributed pure single-qutrit state, six identical copies",
+    "universality": "positive success on every pure nonstabilizer input"
+  },
+  "successfulOutput": {
+    "basisAmplitudes": [
+      0,
+      1,
+      1
+    ],
+    "normalization": "divide by sqrt(2)",
+    "exact": true
+  },
+  "operations": [
+    "qutrit Clifford unitaries",
+    "stabilizer ancillas",
+    "Pauli eigenvalue measurements resolving all three outcomes",
+    "classical randomness and feedforward",
+    "postselection",
+    "discards"
+  ],
+  "quantity": "optimal unconditional Haar-average probability per six-copy attempt",
+  "value": {
+    "numerator": 2,
+    "denominator": 5
+  },
+  "rootDirections": 3280,
+  "unreducedEightSectorValue": {
+    "numerator": 18144,
+    "denominator": 45360
+  },
+  "firstDirectionHistogram": [
+    {
+      "score": 828,
+      "diagonal": 0,
+      "withShift": 270
+    },
+    {
+      "score": 864,
+      "diagonal": 0,
+      "withShift": 360
+    },
+    {
+      "score": 1008,
+      "diagonal": 0,
+      "withShift": 540
+    },
+    {
+      "score": 1080,
+      "diagonal": 0,
+      "withShift": 540
+    },
+    {
+      "score": 1116,
+      "diagonal": 0,
+      "withShift": 45
+    },
+    {
+      "score": 1134,
+      "diagonal": 0,
+      "withShift": 540
+    },
+    {
+      "score": 1170,
+      "diagonal": 0,
+      "withShift": 300
+    },
+    {
+      "score": 1188,
+      "diagonal": 0,
+      "withShift": 45
+    },
+    {
+      "score": 1404,
+      "diagonal": 0,
+      "withShift": 360
+    },
+    {
+      "score": 1440,
+      "diagonal": 0,
+      "withShift": 120
+    },
+    {
+      "score": 1512,
+      "diagonal": 0,
+      "withShift": 120
+    },
+    {
+      "score": 2052,
+      "diagonal": 25,
+      "withShift": 0
+    },
+    {
+      "score": 2268,
+      "diagonal": 15,
+      "withShift": 0
+    }
+  ],
+  "proofText": "../paper/six-copy-qutrit-concentration.tex",
+  "rawOutput": "results.txt",
+  "reproduce": "reproduce.py"
+}

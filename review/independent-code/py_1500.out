@@ -1,0 +1,12 @@
+nonzero monomial columns: 9  rank of their span: 3
+ type (6, 0, 0) #monomials 3 rank 1 norm^2 1.0
+ type (3, 3, 0) #monomials 3 rank 1 norm^2 20.0
+ type (4, 1, 1) #monomials 3 rank 1 norm^2 30.0
+u support: [0]  |v|^2 = 20  |w|^2 = 30
+orbit rays: 36  entry magnitudes: [0.0, 1.0, 1.414, 2.0, 2.828]
+directions: 3280 364 40  build 47.6s
+1500 (np.int64(1), np.int64(0), np.int64(1), np.int64(2), np.int64(0), np.int64(0), np.int64(0), np.int64(2)) False 11340.0 60s
+histogram (score, diagonal): count
+(11340, False) 2
+best integer score 11340  nv,nw = 20 30
+sector contribution = 1/40  x8 = 1/5
