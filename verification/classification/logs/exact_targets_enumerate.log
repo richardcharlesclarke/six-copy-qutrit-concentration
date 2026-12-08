@@ -1,0 +1,55 @@
+exact orbit Norrell (0,1,1): 36 rays
+exact orbit Strange (0,1,-1): 9 rays
+exact orbit O72a (0,2+w,-3-3w): 72 rays
+exact orbit O72b (0,3w,1-w): 72 rays
+exact orbit O108a (2,1,1): 108 rays
+exact orbit O108b (1,1,-1): 108 rays
+exact orbit stabilizer: 12 rays
+leaves 1289433600
+compatible 11802960
+unmatched (compatible, in no registered orbit): 0
+orbit Norrell (0,1,1): 3895840 compatible leaves
+orbit Strange (0,1,-1): 430560 compatible leaves
+orbit O72a (0,2+w,-3-3w): 56160 compatible leaves
+orbit O72b (0,3w,1-w): 56160 compatible leaves
+orbit O108a (2,1,1): 74880 compatible leaves
+orbit O108b (1,1,-1): 477360 compatible leaves
+orbit stabilizer: 6812000 compatible leaves
+
+# one example path per (orbit, exact ratio class): shift clock outcome x3
+CLASS Norrell (0,1,1) | (0:1) w' only | leaves 479440 | path 0 1 0 0 4 0 0 4 1
+CLASS Norrell (0,1,1) | b/a=-2 | leaves 23400 | path 0 61 1 3 0 0 4 0 1
+CLASS Norrell (0,1,1) | b/a=w^2 | leaves 1082640 | path 0 1 0 0 7 1 1 6 2
+CLASS Norrell (0,1,1) | b/a=-2w | leaves 23400 | path 0 61 1 3 6 0 7 4 2
+CLASS Norrell (0,1,1) | (1:0) v only | leaves 98280 | path 0 1 0 0 1 1 0 1 1
+CLASS Norrell (0,1,1) | b/a=w | leaves 1082640 | path 0 1 0 0 7 1 1 3 2
+CLASS Norrell (0,1,1) | b/a=1 | leaves 1082640 | path 0 1 0 0 7 1 1 0 2
+CLASS Norrell (0,1,1) | b/a=-2w^2 | leaves 23400 | path 0 61 1 3 5 2 4 3 1
+CLASS Strange (0,1,-1) | (0:1) w' only | leaves 37440 | path 0 61 1 1 6 0 7 1 1
+CLASS Strange (0,1,-1) | b/a=w^2 | leaves 131040 | path 0 1 1 1 3 0 1 7 1
+CLASS Strange (0,1,-1) | b/a=w | leaves 131040 | path 0 1 1 1 3 1 1 7 0
+CLASS Strange (0,1,-1) | b/a=1 | leaves 131040 | path 0 1 1 1 0 0 1 0 2
+CLASS O72a (0,2+w,-3-3w) | b/a=w^2 | leaves 18720 | path 0 1 1 1 0 0 1 6 0
+CLASS O72a (0,2+w,-3-3w) | b/a=w | leaves 18720 | path 0 1 1 1 5 1 1 5 1
+CLASS O72a (0,2+w,-3-3w) | b/a=1 | leaves 18720 | path 0 1 1 1 7 2 1 1 2
+CLASS O72b (0,3w,1-w) | b/a=w^2 | leaves 18720 | path 0 1 1 1 7 0 1 7 2
+CLASS O72b (0,3w,1-w) | b/a=w | leaves 18720 | path 0 1 1 1 0 0 1 3 1
+CLASS O72b (0,3w,1-w) | b/a=1 | leaves 18720 | path 0 1 1 1 5 0 1 2 0
+CLASS O108a (2,1,1) | (0:1) w' only | leaves 18720 | path 0 61 1 1 6 0 7 6 0
+CLASS O108a (2,1,1) | b/a=w^2 | leaves 18720 | path 0 61 1 3 3 0 7 4 2
+CLASS O108a (2,1,1) | b/a=w | leaves 18720 | path 0 61 1 3 7 1 4 4 1
+CLASS O108a (2,1,1) | b/a=1 | leaves 18720 | path 0 61 1 3 5 2 4 0 2
+CLASS O108b (1,1,-1) | b/a=w^2 | leaves 159120 | path 0 1 1 1 1 0 4 4 2
+CLASS O108b (1,1,-1) | b/a=w | leaves 159120 | path 0 1 1 1 2 0 4 8 2
+CLASS O108b (1,1,-1) | b/a=1 | leaves 159120 | path 0 1 1 1 0 0 4 0 2
+CLASS stabilizer | (0:1) w' only | leaves 1130480 | path 0 1 0 0 1 0 0 7 1
+CLASS stabilizer | b/a=-2 | leaves 149760 | path 0 1 1 1 0 1 4 0 0
+CLASS stabilizer | b/a=w^2 | leaves 1645280 | path 0 1 0 0 1 1 4 0 0
+CLASS stabilizer | b/a=-2w | leaves 149760 | path 0 1 1 1 2 2 4 8 1
+CLASS stabilizer | (1:0) v only | leaves 156000 | path 0 1 1 0 4 0 0 4 1
+CLASS stabilizer | b/a=w | leaves 1645280 | path 0 1 0 0 1 1 4 0 1
+CLASS stabilizer | b/a=1 | leaves 1645280 | path 0 1 0 0 1 1 4 0 2
+CLASS stabilizer | b/a=-2w^2 | leaves 149760 | path 0 1 1 1 1 2 4 4 1
+CLASS stabilizer | b/a=-1/2 | leaves 46800 | path 0 1 1 1 0 0 4 0 0
+CLASS stabilizer | b/a=-w/2 | leaves 46800 | path 0 1 1 1 2 0 4 8 0
+CLASS stabilizer | b/a=-w^2/2 | leaves 46800 | path 0 1 1 1 1 0 4 4 0

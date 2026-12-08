@@ -1,5 +1,7 @@
 # Claude's independent checks
 
+> Note (8 December 2026): "version 4" was an internal pre-release draft of the version 1.0.0 release, not a public version. Section numbers refer to version 1.0.0. This record is otherwise unchanged.
+
 Anthropic Claude Opus 5.5 produced the scripts, C++ source and input tables in this directory during its technical review of the version 4 manuscript. The inputs use its choice of phase convention, relative coordinates and pivot. From this directory the following commands compile and run its integer search and write one result per root direction to a temporary file.
 
 ~~~sh

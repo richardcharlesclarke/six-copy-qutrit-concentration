@@ -1,0 +1,5 @@
+Groebner basis: 19 elements, 3.9s
+quartics through the 12 stabilizer points: 3
+  h^2 in I for h = x0*x1**3 - x0*x2**3
+  h^2 in I for h = x0**3*x2 - x1**3*x2
+  h^2 in I for h = x0**3*x1 - x1*x2**3

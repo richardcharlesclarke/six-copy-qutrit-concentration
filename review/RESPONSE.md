@@ -1,5 +1,7 @@
 # Response to the independent model review
 
+> Note (8 December 2026): "version 4" was an internal pre-release draft of the version 1.0.0 release, not a public version. Section numbers refer to version 1.0.0. This record is otherwise unchanged.
+
 The review was commissioned from Anthropic Claude Opus 5.5 in a fresh Claude Code session. It received a problem statement first, then the version 4 manuscript, its exact source and the verification code. The frozen [review packet](qutrit-independent-review.zip) identifies the version it received. OpenAI Codex prepared the following response and the release version of the paper.
 
 ## Changes made in the release manuscript

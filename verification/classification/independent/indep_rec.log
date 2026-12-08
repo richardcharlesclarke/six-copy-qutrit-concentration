@@ -1,0 +1,21 @@
+orbit Norrell size 36
+orbit Strange size 9
+orbit O108a size 108
+orbit O108b size 108
+orbit O72- size 72
+orbit O72+ size 72
+orbit stab size 12
+leaves 1289433600 compatible 11802960 unknown 0
+  Norrell compatible leaves 3895840
+  Strange compatible leaves 430560
+  O108a compatible leaves 74880
+  O108b compatible leaves 477360
+  O72- compatible leaves 56160
+  O72+ compatible leaves 56160
+  stab compatible leaves 6812000
+== Norrell: best 2268 ; histogram (score diag nondiag): [828 0 270] [864 0 360] [1008 0 540] [1080 0 540] [1116 0 45] [1134 0 540] [1170 0 300] [1188 0 45] [1404 0 360] [1440 0 120] [1512 0 120] [2052 25 0] [2268 15 0]
+== Strange: best 1512 ; histogram (score diag nondiag): [0 10 1125] [540 15 975] [756 0 660] [864 0 360] [1080 0 120] [1512 15 0]
+== O108a: best 864 ; histogram (score diag nondiag): [0 25 930] [324 0 240] [540 0 900] [594 0 540] [648 15 0] [810 0 360] [864 0 270]
+== O108b: best 810 ; histogram (score diag nondiag): [0 25 0] [270 0 45] [405 0 630] [540 15 1170] [810 0 1395]
+== O72-: best 540 ; histogram (score diag nondiag): [0 25 2145] [360 15 525] [540 0 570]
+== O72+: best 540 ; histogram (score diag nondiag): [0 25 2145] [360 15 525] [540 0 570]

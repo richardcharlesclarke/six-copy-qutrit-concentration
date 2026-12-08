@@ -1,0 +1,84 @@
+logs/tree_orbit1.txt: target index 1; 16 accepted leaves per sector; 128 branches in total
+  all accepted branches map Sym^6 onto C*T after their output Clifford; max off-target residual 9.6e-17
+  gate-level Haar yield 0.266666666667; recursion 8*1512/45360 = 4/15 = 0.266666666667
+  p(Strange) = 0.333333
+  p(Norrell) = 0.333333
+  p(T-type) = 0.296296
+  p(O72) = 0.3125
+  p(O108a) = 0.201646
+  p(O108b) = 0.263374
+  p((1,1,0)) = 0.333333
+  p(H-like (1,0,1)+...) = 0.25
+  p(stabilizer |0>) = 2.07114e-32
+  p(stabilizer flat) = 2.7425e-31
+  random inputs: min p = 1.634e-02, mean p = 0.2678 (Haar yield 0.2667)
+logs/tree_orbit2.txt: target index 2; 3 accepted leaves per sector; 24 branches in total
+  all accepted branches map Sym^6 onto C*T after their output Clifford; max off-target residual 9.1e-17
+  gate-level Haar yield 0.095238095238; recursion 8*540/45360 = 2/21 = 0.095238095238
+  p(Strange) = 0.166667
+  p(Norrell) = 0.0833333
+  p(T-type) = 0.0823045
+  p(O72) = 0.109375
+  p(O108a) = 0.0784179
+  p(O108b) = 0.0585277
+  p((1,1,0)) = 0.0833333
+  p(H-like (1,0,1)+...) = 0.105188
+  p(stabilizer |0>) = 8.68563e-33
+  p(stabilizer flat) = 7.81841e-32
+  random inputs: min p = 8.118e-03, mean p = 0.0961 (Haar yield 0.0952)
+logs/tree_orbit3.txt: target index 3; 3 accepted leaves per sector; 24 branches in total
+  all accepted branches map Sym^6 onto C*T after their output Clifford; max off-target residual 9.7e-17
+  gate-level Haar yield 0.095238095238; recursion 8*540/45360 = 2/21 = 0.095238095238
+  p(Strange) = 0.166667
+  p(Norrell) = 0.0833333
+  p(T-type) = 0.0823045
+  p(O72) = 0.144531
+  p(O108a) = 0.0784179
+  p(O108b) = 0.0585277
+  p((1,1,0)) = 0.0833333
+  p(H-like (1,0,1)+...) = 0.105188
+  p(stabilizer |0>) = 8.24342e-33
+  p(stabilizer flat) = 3.60606e-32
+  random inputs: min p = 8.122e-03, mean p = 0.0965 (Haar yield 0.0952)
+logs/tree_orbit4.txt: target index 4; 3 accepted leaves per sector; 24 branches in total
+  all accepted branches map Sym^6 onto C*T after their output Clifford; max off-target residual 1.7e-16
+  gate-level Haar yield 0.152380952381; recursion 8*864/45360 = 16/105 = 0.152380952381
+  p(Strange) = 0.166667
+  p(Norrell) = 0.166667
+  p(T-type) = 0.156379
+  p(O72) = 0.199219
+  p(O108a) = 0.128829
+  p(O108b) = 0.124371
+  p((1,1,0)) = 0.166667
+  p(H-like (1,0,1)+...) = 0.167688
+  p(stabilizer |0>) = 2.32676e-33
+  p(stabilizer flat) = 8.37019e-32
+  random inputs: min p = 1.220e-02, mean p = 0.1522 (Haar yield 0.1524)
+logs/tree_orbit5.txt: target index 5; 6 accepted leaves per sector; 48 branches in total
+  all accepted branches map Sym^6 onto C*T after their output Clifford; max off-target residual 1.1e-16
+  gate-level Haar yield 0.142857142857; recursion 8*810/45360 = 1/7 = 0.142857142857
+  p(Strange) = 0.25
+  p(Norrell) = 0.208333
+  p(T-type) = 0.17284
+  p(O72) = 0.168945
+  p(O108a) = 0.0840192
+  p(O108b) = 0.175583
+  p((1,1,0)) = 0.208333
+  p(H-like (1,0,1)+...) = 0.0922176
+  p(stabilizer |0>) = 3.20023e-33
+  p(stabilizer flat) = 1.68956e-31
+  random inputs: min p = 4.172e-03, mean p = 0.1457 (Haar yield 0.1429)
+logs/tree_orbit0.txt: target index 0; 18 accepted leaves per sector; 144 branches in total
+  all accepted branches map Sym^6 onto C*T after their output Clifford; max off-target residual 8.0e-17
+  gate-level Haar yield 0.400000000000; recursion 8*2268/45360 = 2/5 = 0.400000000000
+  p(Strange) = 0.5
+  p(Norrell) = 0.5
+  p(T-type) = 0.444444
+  p(O72) = 0.46875
+  p(O108a) = 0.302469
+  p(O108b) = 0.395062
+  p((1,1,0)) = 0.5
+  p(H-like (1,0,1)+...) = 0.375
+  p(stabilizer |0>) = 1.90743e-32
+  p(stabilizer flat) = 4.17843e-31
+  random inputs: min p = 2.451e-02, mean p = 0.4017 (Haar yield 0.4000)

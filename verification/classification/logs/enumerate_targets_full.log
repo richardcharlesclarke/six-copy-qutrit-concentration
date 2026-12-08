@@ -1,0 +1,55 @@
+first directions used: 3280
+leaves: 1289433600
+compatible leaves: 11802960
+orbits: 7
+
+ORBIT size 12  leaves 6812000  example ray (0+0w)(0+0w)(-1+1w)
+  canonical normalised rep: 0,0;0,0;1000000,0;
+    ratio b/a=-0.5+0.866025i  leaves 1645280
+    ratio b/a=-0.5+0i  leaves 46800
+    ratio b/a=-0.5-0.866025i  leaves 1645280
+    ratio b/a=-2+0i  leaves 149760
+    ratio b/a=0.25+0.433013i  leaves 46800
+    ratio b/a=0.25-0.433013i  leaves 46800
+    ratio b/a=1+0i  leaves 1645280
+    ratio b/a=1+1.73205i  leaves 149760
+    ratio b/a=1-1.73205i  leaves 149760
+    ratio v:0  leaves 1130480
+    ratio w:0  leaves 156000
+ORBIT size 9  leaves 430560  example ray (0+0w)(-1+1w)(1-1w)
+  canonical normalised rep: 0,0;1000000,0;-1000000,0;
+    ratio b/a=-0.5+0.866025i  leaves 131040
+    ratio b/a=-0.5-0.866025i  leaves 131040
+    ratio b/a=1+0i  leaves 131040
+    ratio v:0  leaves 37440
+ORBIT size 72  leaves 56160  example ray (0+0w)(2+1w)(-3-3w)
+  canonical normalised rep: 0,0;1000000,0;-1500000,-866025;
+    ratio b/a=-0.5+0.866025i  leaves 18720
+    ratio b/a=-0.5-0.866025i  leaves 18720
+    ratio b/a=1+0i  leaves 18720
+ORBIT size 72  leaves 56160  example ray (0+0w)(0+3w)(1-1w)
+  canonical normalised rep: 0,0;1000000,0;-1500000,866025;
+    ratio b/a=-0.5+0.866025i  leaves 18720
+    ratio b/a=-0.5-0.866025i  leaves 18720
+    ratio b/a=1+0i  leaves 18720
+ORBIT size 36  leaves 3895840  example ray (0+0w)(-1-2w)(-1+1w)
+  canonical normalised rep: 0,0;1000000,0;-500000,-866025;
+    ratio b/a=-0.5+0.866025i  leaves 1082640
+    ratio b/a=-0.5-0.866025i  leaves 1082640
+    ratio b/a=-2+0i  leaves 23400
+    ratio b/a=1+0i  leaves 1082640
+    ratio b/a=1+1.73205i  leaves 23400
+    ratio b/a=1-1.73205i  leaves 23400
+    ratio v:0  leaves 479440
+    ratio w:0  leaves 98280
+ORBIT size 108  leaves 74880  example ray (-4-4w)(1+0w)(0+1w)
+  canonical normalised rep: 1000000,0;-1000000,-1732051;-500000,-866025;
+    ratio b/a=-0.5+0.866025i  leaves 18720
+    ratio b/a=-0.5-0.866025i  leaves 18720
+    ratio b/a=1+0i  leaves 18720
+    ratio v:0  leaves 18720
+ORBIT size 108  leaves 477360  example ray (0-1w)(0+2w)(0+2w)
+  canonical normalised rep: 1000000,0;-1000000,0;-1000000,0;
+    ratio b/a=-0.5+0.866025i  leaves 159120
+    ratio b/a=-0.5-0.866025i  leaves 159120
+    ratio b/a=1+0i  leaves 159120

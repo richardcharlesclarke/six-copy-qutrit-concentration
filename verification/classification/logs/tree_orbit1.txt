@@ -1,0 +1,19 @@
+target Strange (0,1,-1)
+tree score 1512 classes (0:1) b/a=1000e-3,0e-3 b/a=-500e-3,866e-3 b/a=-500e-3,-866e-3
+# LEAF (shift clock outcome) x3, digits little-endian base 3, paper decode convention
+LEAF 0 16 1 1 6 0 7 3 1 class (0:1) score 36
+LEAF 0 16 1 1 6 0 7 3 2 class (0:1) score 36
+LEAF 0 16 1 1 6 1 7 3 0 class b/a=-500e-3,866e-3 score 30
+LEAF 0 16 1 1 6 1 7 3 1 class b/a=-500e-3,-866e-3 score 30
+LEAF 0 16 1 1 6 1 7 3 2 class b/a=1000e-3,0e-3 score 30
+LEAF 0 16 1 1 6 2 7 3 0 class b/a=-500e-3,866e-3 score 30
+LEAF 0 16 1 1 6 2 7 3 1 class b/a=1000e-3,0e-3 score 30
+LEAF 0 16 1 1 6 2 7 3 2 class b/a=-500e-3,-866e-3 score 30
+LEAF 0 16 2 1 3 0 7 6 0 class (0:1) score 36
+LEAF 0 16 2 1 3 0 7 6 1 class (0:1) score 36
+LEAF 0 16 2 1 3 1 7 6 0 class b/a=-500e-3,866e-3 score 30
+LEAF 0 16 2 1 3 1 7 6 1 class b/a=1000e-3,0e-3 score 30
+LEAF 0 16 2 1 3 1 7 6 2 class b/a=-500e-3,-866e-3 score 30
+LEAF 0 16 2 1 3 2 7 6 0 class b/a=1000e-3,0e-3 score 30
+LEAF 0 16 2 1 3 2 7 6 1 class b/a=-500e-3,866e-3 score 30
+LEAF 0 16 2 1 3 2 7 6 2 class b/a=-500e-3,-866e-3 score 30

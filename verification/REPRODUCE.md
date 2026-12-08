@@ -47,6 +47,19 @@ The following independent NumPy check compresses physical Pauli projectors onto 
 python3 verification/check_normal_form.py
 ~~~
 
+## Reproduce the target classification (Section 5)
+
+The programs, logs and full instructions are in `verification/classification/README.md`. Run the commands there from that folder. The exact enumeration and per-orbit recursion need only a C++17 compiler.
+
+~~~sh
+cd verification/classification
+c++ -std=c++17 -O3 -pthread code/exact_targets.cpp -o /tmp/exact_targets
+/tmp/exact_targets enumerate
+/tmp/exact_targets yields
+~~~
+
+`enumerate` reports the seven orbits (the six targets and the stabilizer orbit), 1,289,433,600 leaves and 0 compatible leaves outside them. `yields` reports best sector scores 2268 (Norrell), 1512 (Strange), 540 and 540 (O72a, O72b), 864 (O108a) and 810 (O108b), giving the optima 2/5, 4/15, 2/21, 2/21, 16/105 and 1/7. `verification/reproduce.py` and `results.txt` (the 26 November run of programs unchanged since version 1) cover Sections 2–4 only. The Gröbner certificate for the orbits of size 72 needs SymPy (`python3 code/o72_groebner.py`). An independent reimplementation is in `independent/`.
+
 ## Build the paper
 
 The bibliography is included in the source. Tectonic can build the PDF with the following command.

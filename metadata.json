@@ -2,9 +2,9 @@
   "@context": "https://schema.org",
   "@type": "ScholarlyArticle",
   "name": "Optimal copy number and Haar yield for exact qutrit magic concentration",
-  "description": "Computer-assisted proof of the six-copy threshold and sharp Haar-average success probability 2/5 for universal exact concentration of one unknown pure qutrit state into a Norrell state using operational stabilizer circuits.",
+  "description": "Six-copy threshold and sharp Haar-average success probability 2/5 for universal exact concentration of one unknown pure qutrit state into a Norrell state using operational stabilizer circuits, with a computer-assisted classification of all single-qutrit targets reachable exactly from six copies.",
   "inLanguage": "en",
-  "version": "1.0.0",
+  "version": "3.0.0",
   "keywords": [
     "qutrit",
     "Norrell state",
@@ -12,7 +12,8 @@
     "magic state concentration",
     "stabilizer protocol",
     "Haar average",
-    "computer-assisted proof"
+    "computer-assisted proof",
+    "Clifford orbit classification"
   ],
   "contributor": {
     "@type": "Role",
@@ -69,17 +70,24 @@
       "name": "Matched scores for all 3280 first measurement directions",
       "encodingFormat": "text/tab-separated-values",
       "url": "review/direction-comparison.tsv"
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "name": "Six-copy target classification (Section 5)",
+      "programmingLanguage": "C++17, Python 3",
+      "url": "verification/classification/README.md"
     }
   ],
   "review": {
     "@type": "Review",
-    "name": "Independent technical model review of the six-copy Haar optimum",
+    "name": "Independent technical model review of the six-copy Haar optimum (version 1.0.0 manuscript, 26 November 2026)",
     "reviewBody": "Claude Opus 5.5 reported SOUND after an independent implementation and analytic review. This is a technical model review.",
     "url": "review/claude-review.md"
   },
   "datePublished": "2026-11-26",
-  "url": "https://github.com/richardcharlesclarke/six-copy-qutrit-concentration/releases/tag/v1.0.0",
+  "url": "https://github.com/richardcharlesclarke/six-copy-qutrit-concentration/releases/tag/v3.0.0",
   "license": "https://creativecommons.org/publicdomain/zero/1.0/",
   "sameAs": "https://www.alphaxiv.org/abs/2611.six-copy-qutrit-magic-concentration",
-  "identifier": "alphaXiv:2611.six-copy-qutrit-magic-concentration"
+  "identifier": "alphaXiv:2611.six-copy-qutrit-magic-concentration",
+  "dateModified": "2026-12-08"
 }

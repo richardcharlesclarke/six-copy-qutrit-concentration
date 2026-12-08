@@ -1,6 +1,6 @@
 # How the research question changed
 
-Dr Richard Clarke directed the investigation and is its human contact. He set the criteria for choosing a question, selected which leads to pursue, and requested stronger constructions, impossibility proofs and adversarial checks. OpenAI Codex developed the mathematical arguments, manuscript and verification programs. The original human prompts are available in chronological order. [Research prompts](USER-PROMPTS.md)
+Dr Richard Clarke directed the investigation and is its human contact. He set the criteria for choosing a question, selected which leads to pursue, and requested stronger constructions, impossibility proofs and adversarial checks. For version 1, OpenAI Codex developed the mathematical arguments, manuscript and verification programs. Steps 6 and 7 record later changes. The original human prompts are available in chronological order. [Research prompts](USER-PROMPTS.md)
 
 ## From candidates to a precise question
 
@@ -13,6 +13,10 @@ Dr Richard Clarke directed the investigation and is its human contact. He set th
 4. **Separate an attainable yield from its upper bound.** Holding the input promise, target and six-copy budget fixed, Codex found a new protocol averaging 2/5. At that stage the upper bound for arbitrary stabilizer circuits was still 4/7. The bound counts the 16 dimensions left after an exact protocol rejects the 12 independent stabilizer input powers in the 28-dimensional symmetric space. An exhaustive search of adaptive measurements in the computational basis established optimality only for that family. [Construction and dimension bound, Section 2](../paper/six-copy-qutrit-concentration.tex)
 
 5. **Test what the search leaves out.** Clarke asked whether another measurement basis or a more general adaptive circuit could beat 2/5. The proof puts collective measurements first while preserving the Haar average. In each useful sector a productive branch must reduce the full logical rank from 81 to 3. Each rank-reducing Pauli measurement divides it by three. This justifies searching three successive logical measurements even when the physical circuit uses ancillas or discards. The integer calculation gives at most 1/20 of unconditional Haar probability from each of eight sectors. The construction attains their sum, 2/5. [Upper-bound proof, Section 3](../paper/six-copy-qutrit-concentration.tex)
+
+6. **Strengthen the copy threshold (1 December 2026).** During an editorial review, Claude Fable 5.2 observed that the five-copy proof uses positive success at only one input. Codex drafted the stronger statement, that five or fewer copies give zero success on every pure input, and Claude reviewed it separately. This became version 2 on alphaXiv.
+
+7. **Ask which other targets six copies reach (8 December 2026).** Claude Opus 5.5 classified every single-qutrit target reachable exactly from six copies: six Clifford orbits, each with a universal protocol, and no target outside Q(ω) for any number of copies. This is Section 5 of version 3. Its programs are in [verification/classification](../verification/classification/README.md).
 
 ## Reproduce or challenge it
 

@@ -1,0 +1,170 @@
+LEAF [(1, 3, 0), (0, 3, 1), (3, 1, 0)]  (shift, clock, outcome) per level, digits little-endian
+  output amplitude 0:
+      w^0 * [W*w^0]  word 000102
+      w^0 * [V*w^1]  word 010101
+      w^0 * [W*w^0]  word 020100
+      w^0 * [V*w^1]  word 000111
+      w^0 * [V*w^1]  word 010110
+      w^0 * [0]  word 020112
+      w^0 * [W*w^0]  word 000120
+      w^0 * [0]  word 010122
+      w^0 * [0]  word 020121
+    total = 3*V*w^1 + 3*W*w^0
+  output amplitude 1:
+      w^0 * [V*w^1]  word 001101
+      w^2 * [V*w^1]  word 011100
+      w^1 * [0]  word 021102
+      w^2 * [V*w^1]  word 001110
+      w^1 * [W*w^2]  word 011112
+      w^0 * [W*w^2]  word 021111
+      w^1 * [0]  word 001122
+      w^0 * [W*w^2]  word 011121
+      w^2 * [0]  word 021120
+    total = 2*V*w^0 + 1*V*w^1 + 1*W*w^0 + 2*W*w^2
+  output amplitude 2:
+      w^0 * [W*w^0]  word 002100
+      w^1 * [0]  word 012102
+      w^2 * [0]  word 022101
+      w^1 * [0]  word 002112
+      w^2 * [W*w^2]  word 012111
+      w^0 * [0]  word 022110
+      w^2 * [0]  word 002121
+      w^0 * [0]  word 012120
+      w^1 * [W*w^1]  word 022122
+    total = 1*W*w^0 + 1*W*w^1 + 1*W*w^2
+LEAF [(16, 10, 0), (0, 12, 1), (3, 7, 1)]  (shift, clock, outcome) per level, digits little-endian
+  output amplitude 0:
+      w^0 * [W*w^0]  word 000102
+      w^2 * [0]  word 012201
+      w^2 * [W*w^0]  word 021000
+      w^1 * [W*w^0]  word 000012
+      w^1 * [W*w^2]  word 012111
+      w^2 * [0]  word 021210
+      w^0 * [V*w^2]  word 000222
+      w^1 * [0]  word 012021
+      w^0 * [0]  word 021120
+    total = 1*V*w^2 + 2*W*w^0 + 1*W*w^1 + 1*W*w^2
+  output amplitude 1:
+      w^0 * [V*w^1]  word 001101
+      w^2 * [W*w^0]  word 010200
+      w^2 * [V*w^2]  word 022002
+      w^0 * [V*w^1]  word 001011
+      w^0 * [V*w^1]  word 010110
+      w^1 * [W*w^1]  word 022212
+      w^1 * [0]  word 001221
+      w^2 * [W*w^0]  word 010020
+      w^1 * [W*w^1]  word 022122
+    total = 4*V*w^1 + 4*W*w^2
+  output amplitude 2:
+      w^0 * [W*w^0]  word 002100
+      w^2 * [0]  word 011202
+      w^2 * [W*w^0]  word 020001
+      w^2 * [W*w^0]  word 002010
+      w^2 * [W*w^2]  word 011112
+      w^0 * [0]  word 020211
+      w^2 * [V*w^2]  word 002220
+      w^0 * [0]  word 011022
+      w^2 * [0]  word 020121
+    total = 1*V*w^1 + 1*W*w^0 + 1*W*w^1 + 2*W*w^2
+LEAF [(16, 10, 2), (0, 7, 1), (4, 0, 0)]  (shift, clock, outcome) per level, digits little-endian
+  output amplitude 0:
+      w^0 * [W*w^0]  word 001002
+      w^2 * [V*w^1]  word 010101
+      w^2 * [V*w^2]  word 022200
+      w^0 * [0]  word 002112
+      w^1 * [W*w^2]  word 011211
+      w^0 * [W*w^0]  word 020010
+      w^0 * [V*w^2]  word 000222
+      w^0 * [0]  word 012021
+      w^1 * [0]  word 021120
+    total = 1*V*w^0 + 1*V*w^1 + 1*V*w^2 + 3*W*w^0
+  output amplitude 1:
+      w^0 * [V*w^1]  word 001011
+      w^2 * [V*w^1]  word 010110
+      w^2 * [W*w^1]  word 022212
+      w^0 * [0]  word 002121
+      w^1 * [0]  word 011220
+      w^0 * [V*w^2]  word 020022
+      w^0 * [W*w^0]  word 000201
+      w^0 * [W*w^0]  word 012000
+      w^1 * [0]  word 021102
+    total = 1*V*w^0 + 1*V*w^1 + 1*V*w^2 + 3*W*w^0
+  output amplitude 2:
+      w^0 * [W*w^0]  word 001020
+      w^2 * [0]  word 010122
+      w^2 * [W*w^1]  word 022221
+      w^0 * [W*w^0]  word 002100
+      w^1 * [0]  word 011202
+      w^0 * [W*w^0]  word 020001
+      w^0 * [W*w^0]  word 000210
+      w^0 * [0]  word 012012
+      w^1 * [W*w^2]  word 021111
+    total = 6*W*w^0
+LEAF [(1, 3, 0), (0, 3, 1), (4, 3, 0)]  (shift, clock, outcome) per level, digits little-endian
+  output amplitude 0:
+      w^0 * [W*w^0]  word 000102
+      w^0 * [V*w^1]  word 010101
+      w^0 * [W*w^0]  word 020100
+      w^0 * [V*w^1]  word 001110
+      w^2 * [W*w^2]  word 011112
+      w^1 * [W*w^2]  word 021111
+      w^2 * [0]  word 002121
+      w^0 * [0]  word 012120
+      w^1 * [W*w^1]  word 022122
+    total = 2*V*w^1 + 3*W*w^0 + 1*W*w^1 + 1*W*w^2
+  output amplitude 1:
+      w^0 * [V*w^1]  word 000111
+      w^0 * [V*w^1]  word 010110
+      w^0 * [0]  word 020112
+      w^2 * [0]  word 001122
+      w^1 * [W*w^2]  word 011121
+      w^0 * [0]  word 021120
+      w^0 * [W*w^0]  word 002100
+      w^1 * [0]  word 012102
+      w^2 * [0]  word 022101
+    total = 2*V*w^1 + 2*W*w^0
+  output amplitude 2:
+      w^0 * [W*w^0]  word 000120
+      w^0 * [0]  word 010122
+      w^0 * [0]  word 020121
+      w^1 * [V*w^1]  word 001101
+      w^0 * [V*w^1]  word 011100
+      w^2 * [0]  word 021102
+      w^1 * [0]  word 002112
+      w^2 * [W*w^2]  word 012111
+      w^0 * [0]  word 022110
+    total = 1*V*w^1 + 1*V*w^2 + 1*W*w^0 + 1*W*w^1
+LEAF [(1, 3, 1), (0, 21, 1), (3, 0, 2)]  (shift, clock, outcome) per level, digits little-endian
+  output amplitude 0:
+      w^0 * [W*w^0]  word 000102
+      w^1 * [V*w^1]  word 010101
+      w^2 * [W*w^0]  word 020100
+      w^2 * [W*w^0]  word 000210
+      w^0 * [0]  word 010212
+      w^1 * [0]  word 020211
+      w^1 * [W*w^0]  word 000021
+      w^2 * [W*w^0]  word 010020
+      w^0 * [V*w^2]  word 020022
+    total = 2*V*w^2 + 1*W*w^0 + 1*W*w^1 + 3*W*w^2
+  output amplitude 1:
+      w^0 * [V*w^1]  word 001101
+      w^0 * [V*w^1]  word 011100
+      w^0 * [0]  word 021102
+      w^2 * [0]  word 001212
+      w^2 * [W*w^2]  word 011211
+      w^2 * [0]  word 021210
+      w^1 * [W*w^0]  word 001020
+      w^1 * [0]  word 011022
+      w^1 * [0]  word 021021
+    total = 2*V*w^1 + 2*W*w^1
+  output amplitude 2:
+      w^0 * [W*w^0]  word 002100
+      w^2 * [0]  word 012102
+      w^1 * [0]  word 022101
+      w^2 * [0]  word 002211
+      w^1 * [0]  word 012210
+      w^0 * [W*w^1]  word 022212
+      w^1 * [V*w^2]  word 002022
+      w^0 * [0]  word 012021
+      w^2 * [V*w^2]  word 022020
+    total = 1*V*w^0 + 1*V*w^1 + 1*W*w^0 + 1*W*w^1

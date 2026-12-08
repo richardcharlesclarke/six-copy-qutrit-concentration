@@ -1,0 +1,43 @@
+isotropic 3-dimensional subspaces: 918400 (expected 918400)
+codes examined: 24796800 (expected 24796800)
+compatible codes: 226980
+unknown: 0
+Norrell: 74920 codes
+    ratio (0:1): 9220
+    ratio (1:0): 1890
+    ratio b/a=-0.5+0.866i: 20820
+    ratio b/a=-0.5-0.866i: 20820
+    ratio b/a=-2+0i: 450
+    ratio b/a=1+0i: 20820
+    ratio b/a=1+1.732i: 450
+    ratio b/a=1-1.732i: 450
+O108a: 1440 codes
+    ratio (0:1): 360
+    ratio b/a=-0.5+0.866i: 360
+    ratio b/a=-0.5-0.866i: 360
+    ratio b/a=1+0i: 360
+O108b: 9180 codes
+    ratio b/a=-0.5+0.866i: 3060
+    ratio b/a=-0.5-0.866i: 3060
+    ratio b/a=1+0i: 3060
+O72 (a or b): 2160 codes
+    ratio b/a=-0.5+0.866i: 720
+    ratio b/a=-0.5-0.866i: 720
+    ratio b/a=1+0i: 720
+Strange: 8280 codes
+    ratio (0:1): 720
+    ratio b/a=-0.5+0.866i: 2520
+    ratio b/a=-0.5-0.866i: 2520
+    ratio b/a=1+0i: 2520
+stabilizer: 131000 codes
+    ratio (0:1): 21740
+    ratio (1:0): 3000
+    ratio b/a=-0.5+0.866i: 31640
+    ratio b/a=-0.5+0i: 900
+    ratio b/a=-0.5-0.866i: 31640
+    ratio b/a=-2+0i: 2880
+    ratio b/a=0.25+0.433i: 900
+    ratio b/a=0.25-0.433i: 900
+    ratio b/a=1+0i: 31640
+    ratio b/a=1+1.732i: 2880
+    ratio b/a=1-1.732i: 2880

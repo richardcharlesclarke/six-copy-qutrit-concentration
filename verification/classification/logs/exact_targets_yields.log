@@ -1,0 +1,68 @@
+exact orbit Norrell (0,1,1): 36 rays
+exact orbit Strange (0,1,-1): 9 rays
+exact orbit O72a (0,2+w,-3-3w): 72 rays
+exact orbit O72b (0,3w,1-w): 72 rays
+exact orbit O108a (2,1,1): 108 rays
+exact orbit O108b (1,1,-1): 108 rays
+exact orbit stabilizer: 12 rays
+== Norrell (0,1,1)
+score	diagonal	nondiagonal
+828	0	270
+864	0	360
+1008	0	540
+1080	0	540
+1116	0	45
+1134	0	540
+1170	0	300
+1188	0	45
+1404	0	360
+1440	0	120
+1512	0	120
+2052	25	0
+2268	15	0
+best sector score 2268 / 45360 ; eight-sector Haar yield = 18144/45360
+
+== Strange (0,1,-1)
+score	diagonal	nondiagonal
+0	10	1125
+540	15	975
+756	0	660
+864	0	360
+1080	0	120
+1512	15	0
+best sector score 1512 / 45360 ; eight-sector Haar yield = 12096/45360
+
+== O72a (0,2+w,-3-3w)
+score	diagonal	nondiagonal
+0	25	2145
+360	15	525
+540	0	570
+best sector score 540 / 45360 ; eight-sector Haar yield = 4320/45360
+
+== O72b (0,3w,1-w)
+score	diagonal	nondiagonal
+0	25	2145
+360	15	525
+540	0	570
+best sector score 540 / 45360 ; eight-sector Haar yield = 4320/45360
+
+== O108a (2,1,1)
+score	diagonal	nondiagonal
+0	25	930
+324	0	240
+540	0	900
+594	0	540
+648	15	0
+810	0	360
+864	0	270
+best sector score 864 / 45360 ; eight-sector Haar yield = 6912/45360
+
+== O108b (1,1,-1)
+score	diagonal	nondiagonal
+0	25	0
+270	0	45
+405	0	630
+540	15	1170
+810	0	1395
+best sector score 810 / 45360 ; eight-sector Haar yield = 6480/45360
+

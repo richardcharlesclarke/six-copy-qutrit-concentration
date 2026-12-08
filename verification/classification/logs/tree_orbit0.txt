@@ -1,0 +1,21 @@
+target Norrell (0,1,1)
+tree score 2268 classes (1:0) (0:1)
+# LEAF (shift clock outcome) x3, digits little-endian base 3, paper decode convention
+LEAF 0 1 0 0 7 0 0 1 1 class (1:0) score 6
+LEAF 0 1 0 0 7 0 0 1 2 class (1:0) score 6
+LEAF 0 1 0 0 7 1 0 4 0 class (0:1) score 4
+LEAF 0 1 0 0 7 1 0 4 2 class (0:1) score 4
+LEAF 0 1 0 0 7 2 0 4 0 class (0:1) score 4
+LEAF 0 1 0 0 7 2 0 4 1 class (0:1) score 4
+LEAF 0 1 1 0 4 0 0 4 0 class (0:1) score 4
+LEAF 0 1 1 0 4 0 0 4 2 class (0:1) score 4
+LEAF 0 1 1 0 4 1 0 1 0 class (1:0) score 6
+LEAF 0 1 1 0 4 1 0 1 1 class (1:0) score 6
+LEAF 0 1 1 0 4 2 0 4 0 class (0:1) score 4
+LEAF 0 1 1 0 4 2 0 4 2 class (0:1) score 4
+LEAF 0 1 2 0 4 0 0 4 0 class (0:1) score 4
+LEAF 0 1 2 0 4 0 0 4 1 class (0:1) score 4
+LEAF 0 1 2 0 4 1 0 4 0 class (0:1) score 4
+LEAF 0 1 2 0 4 1 0 4 1 class (0:1) score 4
+LEAF 0 1 2 0 4 2 0 1 0 class (1:0) score 6
+LEAF 0 1 2 0 4 2 0 1 2 class (1:0) score 6
