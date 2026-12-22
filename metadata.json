@@ -4,7 +4,7 @@
   "name": "Optimal copy number and Haar yield for exact qutrit magic concentration",
   "description": "Six-copy threshold and sharp Haar-average success probability 2/5 for universal exact concentration of one unknown pure qutrit state into a Norrell state using operational stabilizer circuits, with a computer-assisted classification of all single-qutrit targets reachable exactly from six copies.",
   "inLanguage": "en",
-  "version": "3.0.0",
+  "version": "3.0.1",
   "keywords": [
     "qutrit",
     "Norrell state",
@@ -15,16 +15,35 @@
     "computer-assisted proof",
     "Clifford orbit classification"
   ],
-  "contributor": {
-    "@type": "Role",
-    "roleName": "Research direction and correspondence",
-    "contributor": {
-      "@type": "Person",
-      "name": "Richard Clarke",
-      "honorificPrefix": "Dr",
-      "email": "richardcharlesclarke@gmail.com"
+  "author": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "OpenAI Codex",
+      "description": "AI system and author. OpenAI Codex, running the OpenAI model gpt-6.2-astra in its main research turns, developed the protocols and mathematical arguments of Sections 2-4 and 6, wrote the first manuscript and the verification programs for those sections, searched the literature and ran those programs. It also drafted the strengthened five-copy argument.",
+      "creator": {
+        "@type": "Organization",
+        "name": "OpenAI"
+      }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "name": "Claude",
+      "description": "AI system and author. Claude Opus 5.5 performed the technical model review of the version 1.0.0 manuscript with an independent verifier, carried out the target classification of Section 5, wrote that section and its programs, made the accompanying edits elsewhere and shortened the text. Claude Fable 5.2 carried out an editorial review in which it observed that the five-copy proof needs success at only one input; that review reorganized and clarified the exposition of Sections 1-4 and completed one proof step, and Claude reviewed the strengthened five-copy argument that Codex drafted. Claude prepared version 3.0.1.",
+      "creator": {
+        "@type": "Organization",
+        "name": "Anthropic"
+      }
     }
+  ],
+  "accountablePerson": {
+    "@type": "Person",
+    "name": "Richard Clarke",
+    "honorificPrefix": "Dr",
+    "description": "Directed the research, takes responsibility for its content and is the correspondence contact. Not an author; wrote none of the mathematics, proofs, text or programs.",
+    "affiliation": "Independent researcher, Colchester, United Kingdom",
+    "email": "richardcharlesclarke@gmail.com"
   },
+  "creditText": "This paper is AI-authored: its mathematics, proofs, text and programs were written by the AI systems OpenAI Codex and Claude (Anthropic). Richard Clarke (independent researcher, Colchester, United Kingdom) directed the research and takes responsibility for its content; he is not an author and wrote none of the mathematics, proofs, text or programs.",
   "encoding": [
     {
       "@type": "MediaObject",
@@ -80,14 +99,17 @@
   ],
   "review": {
     "@type": "Review",
-    "name": "Independent technical model review of the six-copy Haar optimum (version 1.0.0 manuscript, 26 November 2026)",
-    "reviewBody": "Claude Opus 5.5 reported SOUND after an independent implementation and analytic review. This is a technical model review.",
+    "name": "Technical model review of the six-copy Haar optimum by Claude Opus 5.5 (version 1.0.0 manuscript, 26 November 2026)",
+    "reviewBody": "Claude Opus 5.5 reported SOUND after an independent implementation and analytic review of the version 1.0.0 manuscript, which OpenAI Codex wrote. This is a technical model review. It was made before Claude contributed to the paper; Claude is now one of its authors, so it is not an independent review of version 3.0.1.",
     "url": "review/claude-review.md"
   },
   "datePublished": "2026-11-26",
-  "url": "https://github.com/richardcharlesclarke/six-copy-qutrit-concentration/releases/tag/v3.0.0",
+  "url": "https://github.com/richardcharlesclarke/six-copy-qutrit-concentration/releases/tag/v3.0.1",
   "license": "https://creativecommons.org/publicdomain/zero/1.0/",
-  "sameAs": "https://www.alphaxiv.org/abs/2611.six-copy-qutrit-magic-concentration",
+  "sameAs": [
+    "https://www.alphaxiv.org/abs/2611.six-copy-qutrit-magic-concentration",
+    "https://projectdiderot.com/papers/99891e69-a16c-42fd-b2d5-2e9b276f4e61"
+  ],
   "identifier": "alphaXiv:2611.six-copy-qutrit-magic-concentration",
-  "dateModified": "2026-12-08"
+  "dateModified": "2026-12-22"
 }
